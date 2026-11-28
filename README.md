@@ -23,6 +23,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   Teko is under the SIL Open Font License 1.1 (`fonts/OFL.txt`), not the art licence.
 - `src/textures/batch3/`: HUD icon masters, contact sheets and the delivered rows; `delivered/` keeps glowTrail and Smoke2 as
   delivered, before they were turned to run along the trail (the game maps a trail's V along it).
+- `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
+  (round A, ROBO-291), new ids the game assembles by neighbours (ROBO-292, ROBO-293); `tex_*` stay. Sheets as generated,
+  contact sheets and mock maps in `src/textures/map-a/`.
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
@@ -49,3 +52,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 9 | Pack 8 with round fixes 1: Pineapple grenade with a matching HUD icon, Break Action shotgun, Caged Ceramic SMG (85% of the old size), Honed Steel menu cursor, and the ten blood splats at 70% radius (`blood05` is now a pooled shape; the game tints them red again) |
 | 10 | Pack 9 with SMG, ShotGun and Grenade at the right size: their DKOs had been exported at 100 units per metre instead of 200, so the guns sat half size inside the ball; `check-dummies.py` now checks the rail position |
 | 11 | Pack 10 with round fixes 2: Twin Red Shells shotgun ammo icon (`CartridgeIcon`), Olive Wrap Molotov icon, Lighter Brass casing texture (`Douille.png`; the casing mesh is unchanged) |
+| 12 | Pack 11 plus map art round A: per map look 6 floor plates, floor and wall decal atlases, 6 wall-top pieces, 6 wall sides and 4 trims (96 new textures; the game uses them once ROBO-292 and ROBO-293 land) |
