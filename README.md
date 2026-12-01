@@ -53,3 +53,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 10 | Pack 9 with SMG, ShotGun and Grenade at the right size: their DKOs had been exported at 100 units per metre instead of 200, so the guns sat half size inside the ball; `check-dummies.py` now checks the rail position |
 | 11 | Pack 10 with round fixes 2: Twin Red Shells shotgun ammo icon (`CartridgeIcon`), Olive Wrap Molotov icon, Lighter Brass casing texture (`Douille.png`; the casing mesh is unchanged) |
 | 12 | Pack 11 plus map art round A: per map look 6 floor plates, floor and wall decal atlases, 6 wall-top pieces, 6 wall sides and 4 trims (96 new textures; the game uses them once ROBO-292 and ROBO-293 land) |
+| 13 | Pack 12 with a red hit vignette: `screenHit` was still the oil and coolant green of pack 7, and the game draws it untinted, so taking a hit showed green splatter at the screen edges after pack 9 made blood red again |
