@@ -26,6 +26,10 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
   (round A, ROBO-291), new ids the game assembles by neighbours (ROBO-292, ROBO-293); `tex_*` stay. Sheets as generated,
   contact sheets and mock maps in `src/textures/map-a/`.
+- `textures/themes/<look>/wall_props` (RGBA 4x4) and `glow_sprites` (RGB 4x4, light on black, drawn additively), and
+  `textures/effects/ember`, `smoke_soft`, `steam`, `dust` (128): map art round B (ROBO-294), used by map lighting
+  (ROBO-295; glow sprites draw only where the pack has them) and wall-top props (ROBO-296). Picked sheets, contact
+  sheets and the export report in `src/textures/map-b/`.
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
@@ -54,3 +58,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 11 | Pack 10 with round fixes 2: Twin Red Shells shotgun ammo icon (`CartridgeIcon`), Olive Wrap Molotov icon, Lighter Brass casing texture (`Douille.png`; the casing mesh is unchanged) |
 | 12 | Pack 11 plus map art round A: per map look 6 floor plates, floor and wall decal atlases, 6 wall-top pieces, 6 wall sides and 4 trims (96 new textures; the game uses them once ROBO-292 and ROBO-293 land) |
 | 13 | Pack 12 with a red hit vignette: `screenHit` was still the oil and coolant green of pack 7, and the game draws it untinted, so taking a hit showed green splatter at the screen edges after pack 9 made blood red again |
+| 14 | Pack 13 plus map art round B: per map look a glow sprite atlas (lamps, vents, lava cracks, light pools) and a wall-top prop atlas, and four particle textures (ember, soft smoke, steam, dust); the game draws glow sprites from this pack on, props once ROBO-296 lands |

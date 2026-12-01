@@ -1,0 +1,9 @@
+PASS B01 v2 wasteland wall_props: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.00%; p98 L 62.5 (max 72)
+PASS B02 v2 wasteland glow_sprites: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.09%
+PASS B03 v2 foundry wall_props: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.01%; p98 L 62.0 (max 72)
+PASS B04 v2 foundry glow_sprites: red 0.00%; blue 0.00%; coolant 0.00%; amber>38 27.80% (max 30%); other>38 0.24%
+PASS B05 v2 winter-coming wall_props: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.00%; p98 L 82.9 (max 90)
+PASS B06 v2 winter-coming glow_sprites: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.00%
+PASS B07 v1 scrap-deck wall_props: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.00%; p98 L 65.8 (max 72)
+PASS B08 v2 scrap-deck glow_sprites: red 0.00%; blue 0.00%; coolant 0.00%; other>38 0.26%
+PASS B09 v1 particles: ember hue 46-95 on 99.5% of lit pixels (min 90%); smoke_soft: white, alpha peak 255, mean 40.5; steam: white, alpha peak 255, mean 6.7; dust: white, alpha peak 255, mean 32.0
