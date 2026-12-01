@@ -17,7 +17,7 @@ textures/Smoke2	textures/Smoke2.png	texture	PNG RGBA 256x256	Piotr Pełzowski	Op
 textures/shotGlow	textures/shotGlow.png	texture	PNG RGBA 64x64	Piotr Pełzowski	Pillow / NumPy	LicenseRef-RV2-Art	Original radial additive falloff
 textures/glowTrail	textures/glowTrail.png	texture	PNG RGBA 64x64	Piotr Pełzowski	Pillow / NumPy	LicenseRef-RV2-Art	Original horizontal additive falloff
 textures/nuzzleFlash	textures/nuzzleFlash.png	texture	PNG RGB 64x64	Piotr Pełzowski	OpenAI ImageGen + Pillow / NumPy	LicenseRef-RV2-Art	Original top-down amber additive muzzle flash
-textures/screenHit	textures/screenHit.png	texture	PNG RGBA 512x512	Piotr Pełzowski	OpenAI ImageGen + Pillow / NumPy	LicenseRef-RV2-Art	Original oil and coolant vignette
+textures/screenHit	textures/screenHit.png	texture	PNG RGBA 512x512	Piotr Pełzowski	OpenAI ImageGen + Pillow / NumPy	LicenseRef-RV2-Art	Original oil and coolant vignette (pack 13 recolours it red in pack/main)
 textures/GrenadeIcon	textures/GrenadeIcon.png	texture	PNG RGBA 64x64	Piotr Pełzowski	Blender + Pillow	LicenseRef-RV2-Art	Robo Violence 2 Batch 2 Grenade.glb
 textures/molotovIcon	textures/molotovIcon.png	texture	PNG RGBA 64x64	Piotr Pełzowski	Blender + Pillow	LicenseRef-RV2-Art	Robo Violence 2 Batch 2 CocktailMolotov.glb
 textures/CartridgeIcon	textures/CartridgeIcon.png	texture	PNG RGBA 64x64	Piotr Pełzowski	Blender + Pillow	LicenseRef-RV2-Art	Robo Violence 2 Batch 2 Douille.glb
