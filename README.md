@@ -24,7 +24,7 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `pack/main/fonts/` Teko SemiBold and Bold (`fonts/title`, `fonts/title-bold`) and Barlow Semi Condensed Medium and SemiBold
   (`fonts/body`, `fonts/body-strong`, OFL-1.1, `fonts/OFL-Barlow.txt`): the interface fonts (game ROBO-263).
 - `textures/ui/`: interface art from GUI round 7 (weapon and counter icons at 128, 32 px glyphs, inset tiles, menu
-  background), exported with `src/ui/export_ui.py`, which also draws `textures/medals/Medal01-11` and `textures/snowflake`.
+  background), exported with `src/ui/export_ui.py`, which also draws `textures/snowflake`.
 - `src/textures/batch3/`: HUD icon masters, contact sheets and the delivered rows; `delivered/` keeps glowTrail and Smoke2 as
   delivered, before they were turned to run along the trail (the game maps a trail's V along it).
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
@@ -63,4 +63,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 12 | Pack 11 plus map art round A: per map look 6 floor plates, floor and wall decal atlases, 6 wall-top pieces, 6 wall sides and 4 trims (96 new textures; the game uses them once ROBO-292 and ROBO-293 land) |
 | 13 | Pack 12 with a red hit vignette: `screenHit` was still the oil and coolant green of pack 7, and the game draws it untinted, so taking a hit showed green splatter at the screen edges after pack 9 made blood red again |
 | 14 | Pack 13 plus map art round B: per map look a glow sprite atlas (lamps, vents, lava cracks, light pools) and a wall-top prop atlas, and four particle textures (ember, soft smoke, steam, dust); the game draws glow sprites from this pack on, props once ROBO-296 lands |
-| 15 | Pack 14 plus the new interface (GUI round 7): Teko SemiBold and Bold, Barlow Semi Condensed Medium and SemiBold, 15 weapon and 3 counter icons rendered from the shipped models (Minibot drawn), UI glyphs and inset tiles, menu background; and the last placeholders: 11 medals and the snowflake |
+| 15 | Pack 14 plus the new interface (GUI round 7): Teko SemiBold and Bold, Barlow Semi Condensed Medium and SemiBold, 15 weapon and 3 counter icons rendered from the shipped models (Minibot drawn), UI glyphs and inset tiles, menu background; and the snowflake |

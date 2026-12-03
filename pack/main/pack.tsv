@@ -274,15 +274,4 @@ textures/ui/weapon-shield	textures/ui/weapon-shield.png	texture	PNG 128×128×32
 textures/ui/weapon-shotgun	textures/ui/weapon-shotgun.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
 textures/ui/weapon-smg	textures/ui/weapon-smg.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
 textures/ui/weapon-sniper	textures/ui/weapon-sniper.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
-textures/medals/Medal01	textures/medals/Medal01.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal02	textures/medals/Medal02.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal03	textures/medals/Medal03.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal04	textures/medals/Medal04.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal05	textures/medals/Medal05.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal06	textures/medals/Medal06.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal07	textures/medals/Medal07.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal08	textures/medals/Medal08.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal09	textures/medals/Medal09.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal10	textures/medals/Medal10.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
-textures/medals/Medal11	textures/medals/Medal11.png	texture	PNG 64×64×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn steel medal with ribbon
 textures/snowflake	textures/snowflake.png	texture	PNG 32×32×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn six-armed flake
