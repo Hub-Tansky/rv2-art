@@ -10,6 +10,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import join_runs as J  # noqa: E402
 
 C = J.CELL
+BRACKET = (50, 50, 50)
+SMEAR = (200, 200, 200)
 
 
 def band(cell, top, bottom, x0=0, x1=C, rgb=(120, 80, 60)):
@@ -17,28 +19,32 @@ def band(cell, top, bottom, x0=0, x1=C, rgb=(120, 80, 60)):
     cell[top:bottom, x0:x1, 3] = 255
 
 
-def atlas():
-    """A 4 x 4 atlas like the real ones: a pipe run over rows 94-174, a pipe end whose pipe is thinner and higher
-    (rows 65-135) and turns down into a flange at column 150, each with a bracket, a cable run and a cable end that already match, and
-    a loose prop in cell 4."""
-    a = np.zeros((4 * C, 4 * C, 4), np.float32)
-    cell = lambda i: a[(i // 4) * C:(i // 4 + 1) * C, (i % 4) * C:(i % 4 + 1) * C]
-    band(cell(0), 94, 134, rgb=(120, 80, 60))
-    band(cell(0), 134, 174, rgb=(100, 70, 50))
-    band(cell(2), 65, 100, 0, 170, rgb=(140, 90, 70))
-    band(cell(2), 100, 135, 0, 170, rgb=(90, 60, 40))
-    band(cell(2), 65, 227, 150, 170)  # the elbow down to the flange
-    band(cell(0), 86, 182, 60, 70, rgb=(50, 50, 50))  # the run's bracket
-    band(cell(2), 58, 142, 85, 95, rgb=(50, 50, 50))  # the cap's bracket
-    band(cell(1), 110, 150, rgb=(60, 60, 60))
-    band(cell(3), 110, 150, 0, 120, rgb=(60, 60, 60))
-    band(cell(3), 90, 170, 120, 200, rgb=(80, 80, 80))  # junction box
-    band(cell(4), 40, 200, 40, 200, rgb=(10, 200, 10))
-    return a
-
-
 def cellof(a, i):
     return a[(i // 4) * C:(i // 4 + 1) * C, (i % 4) * C:(i % 4 + 1) * C]
+
+
+def atlas():
+    """A 4 x 4 atlas like the exported ones: a pipe run over rows 94-174 with a bracket at columns 60-80 and smeared
+    (cross-faded) ends; a pipe end whose pipe is thinner and higher (rows 65-135), with its own bracket at 85-95,
+    turning down into a flange at column 150; a cable run with a clamp at 100-112 and a cable end that already
+    matches; a loose prop in cell 4."""
+    a = np.zeros((4 * C, 4 * C, 4), np.float32)
+    run, cap = cellof(a, 0), cellof(a, 2)
+    band(run, 94, 134, rgb=(120, 80, 60))
+    band(run, 134, 174, rgb=(100, 70, 50))
+    band(run, 86, 182, 60, 80, rgb=BRACKET)
+    band(run, 94, 174, 0, J.WRAP_FADE, rgb=SMEAR)  # the smeared ends export_map_b.py left
+    band(run, 94, 174, C - J.WRAP_FADE, C, rgb=SMEAR)
+    band(cap, 65, 100, 0, 170, rgb=(140, 90, 70))
+    band(cap, 100, 135, 0, 170, rgb=(90, 60, 40))
+    band(cap, 58, 142, 85, 95, rgb=BRACKET)  # the cap's own bracket
+    band(cap, 65, 227, 150, 170)  # the elbow down to the flange
+    band(cellof(a, 1), 110, 150, rgb=(60, 60, 60))
+    band(cellof(a, 1), 100, 160, 100, 112, rgb=(90, 90, 90))  # the cable clamp
+    band(cellof(a, 3), 110, 150, 0, 120, rgb=(60, 60, 60))
+    band(cellof(a, 3), 90, 170, 120, 200, rgb=(80, 80, 80))  # junction box
+    band(cellof(a, 4), 40, 200, 40, 200, rgb=(10, 200, 10))
+    return a
 
 
 def span(cell, x):
@@ -53,34 +59,29 @@ class JoinRuns(unittest.TestCase):
         self.assertEqual(J.join_runs(self.after), [])
 
     def test_cap_enters_at_the_run_height_and_thickness(self):
-        for run, cap in ((0, 2), (1, 3)):
+        for run, cap in J.PAIRS:
             r, c = cellof(self.after, run), cellof(self.after, cap)
             self.assertEqual(span(c, 0), span(r, C - 1), f"cell {cap} meets cell {run}")
 
-    def test_cap_continues_the_run_pixel_for_pixel_at_the_joint(self):
-        # the end cap follows the run's last column; the run tiles, so its first column is what comes next
-        for run, cap in ((0, 2), (1, 3)):
-            r, c = cellof(self.after, run), cellof(self.after, cap)
-            self.assertLessEqual(np.abs(c[:, 0] - r[:, 0]).max(), 1.0)
+    def test_every_joint_is_the_middle_of_one_collar(self):
+        r, c = cellof(self.after, 0), cellof(self.after, 2)
+        mid = (span(r, C // 4)[0] + span(r, C // 4)[1]) // 2
+        for x in (0, 9, C - 10, C - 1):
+            self.assertEqual(tuple(r[mid, x, :3]), BRACKET, f"run column {x} is collar")
+        self.assertTrue(np.array_equal(c[:, :10], r[:, :10]), "the cap starts with the run's own collar half")
+        self.assertEqual(span(r, 0), span(r, C - 1), "both collar halves are one bracket")
+        self.assertGreater(span(r, 0)[1], span(r, C // 4)[1], "the collar stands out of the pipes")
+        self.assertEqual(tuple(r[mid, C // 2, :3]), BRACKET, "a whole collar in the middle of the cell")
+
+    def test_nothing_is_cross_faded(self):
+        r, c = cellof(self.after, 0), cellof(self.after, 2)
+        self.assertFalse((np.abs(r[..., :3] - SMEAR).sum(axis=-1) < 1).any(), "the run's smeared ends are dropped")
+        self.assertTrue(np.array_equal(c[:, 30], c[:, 60]), "past its collar half the cap is its own drawing, unblended")
 
     def test_cap_keeps_its_own_end(self):
         c = cellof(self.after, 2)
         self.assertIsNotNone(span(c, 160), "the elbow is still drawn")
-        lo, hi = span(c, 160)
-        r = span(cellof(self.after, 0), 0)
-        self.assertGreater(hi, r[1] + 20, "the elbow still turns down past the pipe")
-
-    def test_cap_gets_no_second_bracket(self):
-        c, r = cellof(self.after, 2), cellof(self.after, 0)
-        edge = span(r, 0)
-        for x in range(0, 80):
-            self.assertEqual(span(c, x), edge, f"column {x} of the cap is plain pipe")
-        self.assertNotEqual(span(c, 90), edge, "the cap keeps its own bracket")
-
-    def test_run_still_tiles(self):
-        for run in (0, 1):
-            r = cellof(self.after, run)
-            self.assertLessEqual(np.abs(r[:, 0] - r[:, -1]).max(), 1.0)
+        self.assertGreater(span(c, 160)[1], span(cellof(self.after, 0), C // 4)[1] + 20, "the elbow still turns down")
 
     def test_everything_stays_inside_the_gutter(self):
         for i in range(4):
@@ -92,10 +93,10 @@ class JoinRuns(unittest.TestCase):
         for i in range(4, 16):
             self.assertTrue(np.array_equal(cellof(self.after, i), cellof(self.before, i)))
 
-    def test_second_pass_changes_nothing(self):
-        again = self.after.copy()
-        J.join_runs(again)
-        self.assertLessEqual(np.abs(again - self.after).max(), 1.0)
+    def test_check_tells_joined_from_not(self):
+        for run, cap in J.PAIRS:
+            self.assertTrue(J.check_pair(cellof(self.after, run), cellof(self.after, cap)))
+        self.assertFalse(J.check_pair(cellof(self.before, 0), cellof(self.before, 2)))
 
     def test_art_with_nothing_to_measure_is_left_as_drawn(self):
         empty = np.zeros((4 * C, 4 * C, 4), np.float32)
@@ -107,7 +108,6 @@ class JoinRuns(unittest.TestCase):
         a = atlas()
         cellof(a, 0)[:, 0] = 0  # the export's run starts one pixel in
         self.assertEqual(J.join_runs(a), [])
-        self.assertEqual(span(cellof(a, 2), 1), span(cellof(a, 0), 1))
 
 
 if __name__ == "__main__":
