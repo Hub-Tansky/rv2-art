@@ -38,6 +38,11 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   (ROBO-295; glow sprites draw only where the pack has them) and wall-top props (ROBO-296). Picked sheets, contact
   sheets and the export report in `src/textures/map-b/`. After export, `src/textures/map-b/join_runs.py <export themes> <pack themes>`
   fits the pipe and cable ends onto their runs and puts a collar over every joint (ROBO-308); `build-release.sh` checks it.
+- `src/textures/wall-top-fixes/` (ROBO-311): owner-approved replacements in `wall_props` made after round B: Winter Coming
+  cell 8 frost-rimmed shovel, 11 one cross-lashed crate, 14 staggered sandbags; Scrap Deck cell 5 an overhead exhaust pipe.
+  Masters in `src/`, fitted cells in `cells/`; `tools/build-atlases.py` patches only those cells into a pack's atlases
+  (re-run it after any `export_map_b.py` re-export). `textures/effects/exhaust_smoke_atlas` (1024x512, 8 x 4 frames of 128,
+  16 fps, straight alpha, metadata `src/exhaust_smoke_atlas.json`) is the smoke loop the game draws over that pipe.
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
@@ -71,3 +76,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 15 | Pack 14 plus the new interface (GUI round 7): Teko SemiBold and Bold, Barlow Semi Condensed Medium and SemiBold, 15 weapon and 3 counter icons rendered from the shipped models (Minibot drawn), UI glyphs and inset tiles, menu background; and the snowflake |
 | 16 | Pack 15 with readable ball skins (ROBO-309): each of the 17 faces re-projected over a whole hemisphere, the same face on the back, and the team mask a belt between them, so a rolling ball always shows a face and its team colour (before, the face was a small patch near the pole) |
 | 17 | Pack 16 with wall-top pipe and cable ends joined onto their runs in all four map looks: the ends were drawn at another height, thickness and shading than the runs, so every run showed a step at its ends; now every joint sits under a collar, with no cross-fades (`join_runs.py`) |
+| 18 | Pack 17 with approved wall-top replacements (ROBO-311): Winter Coming shovel, one cross-lashed crate and staggered sandbags; Scrap Deck overhead exhaust pipe and its smoke loop `textures/effects/exhaust_smoke_atlas` |

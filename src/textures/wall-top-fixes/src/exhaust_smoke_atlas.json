@@ -1,0 +1,19 @@
+{
+  "file": "../main/textures/effects/exhaust_smoke_atlas.png",
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "columns": 8,
+  "rows": 4,
+  "frameCount": 32,
+  "framesPerSecond": 16,
+  "durationSeconds": 2,
+  "ordering": "row-major, from top left",
+  "loop": true,
+  "anchorPixels": {
+    "x": 64,
+    "y": 64
+  },
+  "alignment": "Place the anchor at the centre of the pipe opening. The preview uses a 117 px outer flange in a 128 px sprite frame.",
+  "alpha": "straight",
+  "peakAlpha": 34
+}
