@@ -33,7 +33,8 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `textures/themes/<look>/wall_props` (RGBA 4x4) and `glow_sprites` (RGB 4x4, light on black, drawn additively), and
   `textures/effects/ember`, `smoke_soft`, `steam`, `dust` (128): map art round B (ROBO-294), used by map lighting
   (ROBO-295; glow sprites draw only where the pack has them) and wall-top props (ROBO-296). Picked sheets, contact
-  sheets and the export report in `src/textures/map-b/`.
+  sheets and the export report in `src/textures/map-b/`. After export, `src/textures/map-b/join_runs.py` rebuilds
+  the pipe and cable ends from their run's own pixels so the joints line up (ROBO-308); `build-release.sh` checks it.
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
@@ -64,3 +65,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 13 | Pack 12 with a red hit vignette: `screenHit` was still the oil and coolant green of pack 7, and the game draws it untinted, so taking a hit showed green splatter at the screen edges after pack 9 made blood red again |
 | 14 | Pack 13 plus map art round B: per map look a glow sprite atlas (lamps, vents, lava cracks, light pools) and a wall-top prop atlas, and four particle textures (ember, soft smoke, steam, dust); the game draws glow sprites from this pack on, props once ROBO-296 lands |
 | 15 | Pack 14 plus the new interface (GUI round 7): Teko SemiBold and Bold, Barlow Semi Condensed Medium and SemiBold, 15 weapon and 3 counter icons rendered from the shipped models (Minibot drawn), UI glyphs and inset tiles, menu background; and the snowflake |
+| 17 | Pack 16 with wall-top pipe and cable ends joined onto their runs in all four map looks: the ends were drawn at another height, thickness and shading than the runs, so every run showed a step at its ends (`join_runs.py`) |
