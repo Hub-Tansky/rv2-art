@@ -14,7 +14,10 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `pack/main/textures/...`: files at the same ids as the base pack.
 - `pack/main/skins/<name>.png` (512x256 RGB, equirectangular) and `<name>_mask.png` (white where team colour goes):
   full-colour ball skins, new ids `skins/<name>` and `skins/<name>_mask` (game ADR ROBO-258). `skin10` is face 08,
-  the default skin.
+  the default skin. Since pack 16 (ROBO-309) each face fills a hemisphere, centred on the equator at u = 0.5, the same
+  face sits on the back (centre u = 0), and the mask is a team belt on the great circle between them, so a rolling
+  ball always shows a face and its team. Made by `tools/skin-faces.py` from the export sources (owner Mac
+  `Assets/new_assets/design/export/src/K*.png`); review sheet `src/skins/review-old-vs-new.jpg`.
 - `pack/main/models/<name>.DKO` with their PNG textures beside them: CTF flags (10 frames, a 1 s loop) and flag pods,
   converted with the game repo's `tools/gltf-to-dko.py` (ADR ROBO-247). Batch 2 adds the 14 weapon models plus
   Hand, Rocket, Douille, Gib, LifePack and Antena, exported straight from Blender. The DKO loads its texture by file
@@ -64,3 +67,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 13 | Pack 12 with a red hit vignette: `screenHit` was still the oil and coolant green of pack 7, and the game draws it untinted, so taking a hit showed green splatter at the screen edges after pack 9 made blood red again |
 | 14 | Pack 13 plus map art round B: per map look a glow sprite atlas (lamps, vents, lava cracks, light pools) and a wall-top prop atlas, and four particle textures (ember, soft smoke, steam, dust); the game draws glow sprites from this pack on, props once ROBO-296 lands |
 | 15 | Pack 14 plus the new interface (GUI round 7): Teko SemiBold and Bold, Barlow Semi Condensed Medium and SemiBold, 15 weapon and 3 counter icons rendered from the shipped models (Minibot drawn), UI glyphs and inset tiles, menu background; and the snowflake |
+| 16 | Pack 15 with readable ball skins (ROBO-309): each of the 17 faces re-projected over a whole hemisphere, the same face on the back, and the team mask a belt between them, so a rolling ball always shows a face and its team colour (before, the face was a small patch near the pole) |
