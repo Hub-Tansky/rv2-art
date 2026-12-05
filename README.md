@@ -40,7 +40,8 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 
 ## Release
 
-1. `tools/build-release.sh <n>` builds `rv2-art-<n>.tar.gz` (reproducible) and prints its SHA-256.
+1. `tools/build-release.sh <n>` builds `rv2-art-<n>.tar.gz` (reproducible) and prints its SHA-256. Needs GNU tar, Python 3
+   with numpy and Pillow (the wall_props join check).
 2. `gh release create rv2-art-<n> rv2-art-<n>.tar.gz --repo Hub-Tansky/rv2-art --title "Art pack <n>"`
 3. In the game repo, pin version, URL and SHA-256 in `game/src/ArtPack.cpp`.
 

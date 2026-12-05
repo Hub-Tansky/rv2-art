@@ -49,7 +49,8 @@ def span(cell, x):
 class JoinRuns(unittest.TestCase):
     def setUp(self):
         self.before = atlas()
-        self.after = J.join_runs(self.before.copy())
+        self.after = self.before.copy()
+        self.assertEqual(J.join_runs(self.after), [])
 
     def test_cap_enters_at_the_run_height_and_thickness(self):
         for run, cap in ((0, 2), (1, 3)):
@@ -92,12 +93,21 @@ class JoinRuns(unittest.TestCase):
             self.assertTrue(np.array_equal(cellof(self.after, i), cellof(self.before, i)))
 
     def test_second_pass_changes_nothing(self):
-        again = J.join_runs(self.after.copy())
+        again = self.after.copy()
+        J.join_runs(again)
         self.assertLessEqual(np.abs(again - self.after).max(), 1.0)
 
     def test_art_with_nothing_to_measure_is_left_as_drawn(self):
         empty = np.zeros((4 * C, 4 * C, 4), np.float32)
-        self.assertTrue(np.array_equal(J.join_runs(empty.copy()), empty))
+        out = empty.copy()
+        self.assertEqual(J.join_runs(out), [2, 3], "both caps are reported as not joined")
+        self.assertTrue(np.array_equal(out, empty))
+
+    def test_run_with_a_clear_first_column(self):
+        a = atlas()
+        cellof(a, 0)[:, 0] = 0  # the export's run starts one pixel in
+        self.assertEqual(J.join_runs(a), [])
+        self.assertEqual(span(cellof(a, 2), 1), span(cellof(a, 0), 1))
 
 
 if __name__ == "__main__":

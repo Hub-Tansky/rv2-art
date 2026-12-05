@@ -100,7 +100,7 @@ def join_pair(run, cap):
 
     # where the cap stops being plain pipe (its bracket, elbow or junction box), or the run does (its first bracket,
     # which the copy must not bring along next to the cap's own): their drawn rows leave the run's edge rows
-    lo, hi = span(run, 0, 1)
+    lo, hi = span(run, 1, 1 + edge)
 
     def plain_until(cell):
         for x in range(2 * edge, CELL // 2):
@@ -122,18 +122,21 @@ def join_pair(run, cap):
 
 
 def join_runs(a):
-    """Returns the atlas (float RGBA, 4 x 4 cells of CELL px) with its pipe and cable ends joined onto the runs."""
+    """Joins the atlas (float RGBA, 4 x 4 cells of CELL px) in place: its pipe and cable ends onto their runs.
+    Returns the end cap cells it could not measure, which stay as drawn."""
+    skipped = []
     for run_i, cap_i in PAIRS:
         run_v, cap_v = cell_view(a, run_i), cell_view(a, cap_i)
         got = join_pair(premultiply(run_v), premultiply(cap_v))
         if got is None:
+            skipped.append(cap_i)
             continue
         for view, p in zip((run_v, cap_v), got):
             c = unpremultiply(p)
             c[:GUTTER] = 0
             c[-GUTTER:] = 0
             view[...] = c
-    return a
+    return skipped
 
 
 def main():
@@ -150,8 +153,13 @@ def main():
         a = np.asarray(Image.open(path).convert("RGBA"), dtype=np.float32)
         if a.shape != (4 * CELL, 4 * CELL, 4):
             sys.exit(f"{path}: expected {4 * CELL} px RGBA")
-        out = np.clip(join_runs(a.copy()) + 0.5, 0, 255).astype(np.uint8)
+        joined = a.copy()
+        skipped = join_runs(joined)
+        out = np.clip(joined + 0.5, 0, 255).astype(np.uint8)
         change = int(np.abs(out.astype(np.float32) - a).max())
+        if skipped:
+            bad.append(look)
+            print(f"{look}: can't measure end cap cell(s) {skipped} against their run; fix the export")
         if check:
             if change > 1:
                 bad.append(look)
@@ -161,7 +169,7 @@ def main():
                 Image.fromarray(out, "RGBA").save(path, optimize=True)
             print(f"{look}: joined, max change {change}")
     if bad:
-        sys.exit("pipe and cable ends not joined onto their runs: " + ", ".join(bad) +
+        sys.exit("pipe and cable ends not joined onto their runs: " + ", ".join(sorted(set(bad))) +
                  "; run src/textures/map-b/join_runs.py on the themes folder")
 
 
