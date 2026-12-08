@@ -2,7 +2,8 @@ Sounds in this pack (pack/main/sounds/, rows with a Creative Commons licence in 
 
 These sounds are not under the Robo Violence 2 Art Licence. Each keeps the licence of its source, below.
 Changes made to every file: converted to WAV, mono, 16-bit, 44100 Hz (tools/convert-sound.sh); other changes are
-named per file. GrenadeRebond.wav and overHeat.wav are silence (CC0) until their sounds arrive.
+named per file. GrenadeRebond, overHeat, Button, ControlOver, Write, Chat, impact, Menu and Music are
+silence (CC0) until their sounds arrive.
 
 SMG.wav
   "Futuristic Weapons: Assault Rifle" by Michael Klier
@@ -214,5 +215,12 @@ rain2.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 GrenadeRebond.wav
 overHeat.wav
+Button.wav
+ControlOver.wav
+Write.wav
+Chat.wav
+impact.wav
+Menu.wav
+Music.wav
   0.05 s of silence by Piotr Pełzowski, until the real sound arrives
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/

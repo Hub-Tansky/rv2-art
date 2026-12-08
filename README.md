@@ -51,16 +51,16 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   Creative Commons licence (CC0-1.0, CC-BY-3.0, CC-BY-4.0 or CC-BY-SA-3.0), named in its `pack.tsv` row with author and
   source, and credited in `sounds/CREDITS.txt` (`check-licence-rows.py` requires the entry). Masters and the licence list
   stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_WWW/`, rv2-docs `00-inbox/Assets/New-sounds/sounds-licensing-new.md`).
-  `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond` and `overHeat` are
-  0.05 s of silence until their sounds arrive. Button, ControlOver, Write, Chat and impact stay the base pack's placeholders;
-  `Menu.ogg` and `Music.ogg` have no file anywhere yet, so the menu and the match play no music.
+  `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond`, `overHeat`,
+  `Button`, `ControlOver`, `Write`, `Chat`, `impact`, `Menu` and `Music` are 0.05 s of silence (`sounds/<name>.wav`) until their
+  sounds arrive, so neither the base pack's placeholders nor BV2 data a player still has underneath play.
 
 ### Adding or replacing a sound
 
 1. `tools/convert-sound.sh <source> pack/main/sounds/<name>.wav` (any format ffmpeg reads; a third argument is an ffmpeg
-   filter, e.g. `atrim=0.10:0.55`). Music (`Menu.ogg`, `Music.ogg`) is copied in as delivered, OGG stereo 44100 Hz.
+   filter, e.g. `atrim=0.10:0.55`). Music is copied in as delivered, OGG stereo 44100 Hz, as `sounds/Menu.ogg` and `sounds/Music.ogg`; delete the silent `.wav`.
 2. In `pack/main/pack.tsv` add or edit the row: id `sounds/<name>` (the base pack's id), file, `sound`, format, author, tool,
-   licence (SPDX id), source URL. For a silence row (`GrenadeRebond`, `overHeat`) replace author, tool, licence and source.
+   licence (SPDX id), source URL. For a silence row replace file, format, author, tool, licence and source.
 3. In `pack/main/sounds/CREDITS.txt` add or edit the entry: file name, title and author, source, licence, changes.
 4. `python3 tools/check-licence-rows.py pack/main/pack.tsv`, then release as below.
 
@@ -97,4 +97,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 16 | Pack 15 with readable ball skins (ROBO-309): each of the 17 faces re-projected over a whole hemisphere, the same face on the back, and the team mask a belt between them, so a rolling ball always shows a face and its team colour (before, the face was a small patch near the pole) |
 | 17 | Pack 16 with wall-top pipe and cable ends joined onto their runs in all four map looks: the ends were drawn at another height, thickness and shading than the runs, so every run showed a step at its ends; now every joint sits under a collar, with no cross-fades (`join_runs.py`) |
 | 18 | Pack 17 with approved wall-top replacements (ROBO-311): Winter Coming shovel, one cross-lashed crate and staggered sandbags; Scrap Deck overhead exhaust pipe and its smoke loop `textures/effects/exhaust_smoke_atlas` |
-| 19 | Pack 18 plus 41 game sounds from batches 2 to 5 under their Creative Commons licences (`sounds/CREDITS.txt`), and silence for `GrenadeRebond` and `overHeat` until their sounds arrive (game ROBO-312) |
+| 19 | Pack 18 plus 41 game sounds from batches 2 to 5 under their Creative Commons licences (`sounds/CREDITS.txt`), and silence for `GrenadeRebond`, `overHeat`, the five menu sounds and both music tracks until their sounds arrive (game ROBO-312) |

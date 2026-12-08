@@ -319,3 +319,10 @@ sounds/wind	sounds/wind.wav	sound	WAV 1ch 44100 Hz 16-bit 6.86 s	p0ss	converted 
 sounds/rain2	sounds/rain2.wav	sound	WAV 1ch 44100 Hz 16-bit 44.37 s	WuxiaScrub	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC0-1.0	https://opengameart.org/content/rain-long-thunder
 sounds/GrenadeRebond	sounds/GrenadeRebond.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
 sounds/overHeat	sounds/overHeat.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/Button	sounds/Button.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/ControlOver	sounds/ControlOver.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/Write	sounds/Write.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/Chat	sounds/Chat.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/impact	sounds/impact.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/Menu	sounds/Menu.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
+sounds/Music	sounds/Music.wav	sound	WAV 1ch 44100 Hz 16-bit 0.05 s	Piotr Pełzowski	ffmpeg anullsrc: 0.05 s of silence until the real sound arrives	CC0-1.0	silence
