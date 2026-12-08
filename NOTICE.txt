@@ -13,6 +13,9 @@ This package contains two separate works, distributed together:
    not covered by the GPL.
    Its font (fonts/Teko-Medium.ttf, "OFL-1.1" in pack.tsv) is Teko, Copyright 2023 The Teko
    Project Authors, under the SIL Open Font License 1.1 (fonts/OFL.txt in the pack).
+   Its sounds (sounds/, rows with a Creative Commons licence in pack.tsv) are by third parties under
+   CC0 1.0, CC BY 3.0, CC BY 4.0 or CC BY-SA 3.0; authors, sources and licences are in
+   sounds/CREDITS.txt in the pack.
 
 The program also runs without the art pack, using the free placeholder pack (main/pack.tsv,
 GPL-3.0-or-later). Third-party licences are in licenses/.
