@@ -1,0 +1,218 @@
+Sounds in this pack (pack/main/sounds/, rows with a Creative Commons licence in pack.tsv)
+
+These sounds are not under the Robo Violence 2 Art Licence. Each keeps the licence of its source, below.
+Changes made to every file: converted to WAV, mono, 16-bit, 44100 Hz (tools/convert-sound.sh); other changes are
+named per file. GrenadeRebond.wav and overHeat.wav are silence (CC0) until their sounds arrive.
+
+SMG.wav
+  "Futuristic Weapons: Assault Rifle" by Michael Klier
+  Source: https://opengameart.org/content/futuristic-weapons-assault-rifle
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+ChainGun.wav
+  "fake_gunfire_1" by The Berklee College of Music (Berklee44v13)
+  Source: http://www.archive.org/details/Berklee44v13
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+DualMachineGun.wav
+  "Machine Gun 001 - loop.ogg" by pgi
+  Source: https://freesound.org/s/212602/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+Shotgun.wav
+  "Futuristic Shotgun" by Michael Klier
+  Source: https://opengameart.org/content/futuristic-shotgun
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+Sniper.wav
+  "Rifle Gun Shot 02.wav" by LilMati
+  Source: https://freesound.org/s/484036/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+Bazooka.wav
+  "Die for the Empire sound effects (submitted by TheBlackSword)" by dklon, Tiny Worlds, Ambrosia Software, Jalastrom, Little Robot Sound Factory, Bart, copyc4t, Ecrivain, TheBlackSword
+  Source: https://opengameart.org/content/die-for-the-empire-sound-effects-lasers-bombs-explosions-bullets
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+Grenade.wav
+  "sfx_throw" by Blender Foundation (apricot.blender.org)
+  Source: https://opengameart.org/content/sfxthrow
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+FlameThrower.wav
+  "Fire Flame Burner" by qubodup
+  Source: https://freesound.org/s/176724/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+PhotonRifle.wav
+  "synth_laser1" by The Berklee College of Music (Berklee44v13)
+  Source: http://www.archive.org/details/Berklee44v13
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+Siren.WAV
+  "alarm.wav" by BigDino1995
+  Source: https://freesound.org/s/697632/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+knifes.wav
+  "knifesharpener1" by The Berklee College of Music (Berklee44v13), submitted by qubodup
+  Source: http://www.archive.org/details/Berklee44v13
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+shield.wav
+  "Resonant_FM_laser2" by The Berklee College of Music (Berklee44v13)
+  Source: http://www.archive.org/details/Berklee44v13
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+equip.wav
+  "equip.mp3" by Loyalty_Freak_Music
+  Source: https://freesound.org/s/407481/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+hit1.wav
+  "Thud 2.wav" by nebulasnails
+  Source: https://freesound.org/s/405537/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+hit2.wav
+  "thud.wav" by xggw
+  Source: https://freesound.org/s/339114/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+hit.wav
+  "Thud1.wav" by nebulasnails
+  Source: https://freesound.org/s/405539/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+BaboCreve1.wav
+  "Smashing head on wall" by pfranzen
+  Source: https://freesound.org/s/377157/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+BaboCreve2.wav
+  "HEAVY_SMASH_001.wav" by JoelAudio
+  Source: https://freesound.org/s/135453/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+BaboCreve3.wav
+  "HEAVY_SMASH_001.wav" by JoelAudio
+  Source: https://freesound.org/s/135453/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: temporary copy of BaboCreve2
+
+Explosion1.wav
+  "Rumble Explosion" by Michel Baradari (apollo-music.de), submitted by qubodup
+  Source: https://opengameart.org/content/rumbleexplosion
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+ric1.wav
+  "pistol shot ricochet clean.wav" by cetsoundcrew
+  Source: https://freesound.org/s/521370/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+ric2.wav
+  "Bullet_Ricochet_02" by Artmasterrich
+  Source: https://freesound.org/s/345412/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+ric3.wav
+  "Gun Shot.wav" by Bird_man
+  Source: https://freesound.org/s/275151/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+ric4.wav
+  "pistol shot ricochet clean.wav" by cetsoundcrew
+  Source: https://freesound.org/s/521370/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: temporary copy of ric1
+
+ric5.wav
+  "Gun Shot.wav" by Bird_man
+  Source: https://freesound.org/s/275151/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: temporary copy of ric3
+
+douille1.wav
+  "Bullet case 7.62mm on concrete 1" by Joseph Sardin (BigSoundBank)
+  Source: https://bigsoundbank.com/bullet-case-7-62mm-on-concrete-1-s1367.html
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+douille2.wav
+  "Bullet case 5.56mm on concrete 2" by Joseph Sardin (BigSoundBank)
+  Source: https://bigsoundbank.com/bullet-case-5-56mm-on-concrete-2-s1362.html
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+douille3.wav
+  "Bullet case 5.56mm on concrete 5" by Joseph Sardin (BigSoundBank)
+  Source: https://bigsoundbank.com/bullet-case-5-56mm-on-concrete-5-s1365.html
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+shotgunReload.wav
+  "Toy Double Barrel Shotgun Reloading" by JumboSizedFish
+  Source: https://freesound.org/s/693507/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: first pump only, 0.10 to 0.55 s
+
+PhotonStart.wav
+  "synth_laser4" by The Berklee College of Music (Berklee44v13)
+  Source: http://www.archive.org/details/Berklee44v13
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+LifePack.wav
+  "Spell Sounds Starter Pack, spell.ogg" by p0ss
+  Source: https://opengameart.org/content/spell-sounds-starter-pack
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+lavasteam.wav
+  "Lava Splash" by Michel Baradari (apollo-music.de)
+  Source: https://opengameart.org/content/lava-splash
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+cocktailmolotov.wav
+  "Short-Fireball-Woosh.flac" by wjl
+  Source: https://freesound.org/s/267887/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+ftook.wav
+  "slap.wav" by VitaWrap
+  Source: https://freesound.org/s/208432/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+etook.wav
+  "Alarm Siren.wav" by mirkosukovic
+  Source: https://freesound.org/s/435666/
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+return.wav
+  "Typewriter Bell.wav" by ramsamba
+  Source: https://freesound.org/s/318687/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+cheerRedTeam.wav
+  "Applause" by Blender Foundation (apricot.blender.org)
+  Source: https://opengameart.org/content/applause
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+cheerBlueTeam.wav
+  "Applause" by Blender Foundation (apricot.blender.org)
+  Source: https://opengameart.org/content/applause
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+lava.wav
+  "Lava Loop" by Blender Foundation (apricot.blender.org), submitted by Lamoot
+  Source: https://opengameart.org/content/lava-loop
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+
+wind.wav
+  "Spell Sounds Starter Pack, wind.ogg" by p0ss
+  Source: https://opengameart.org/content/spell-sounds-starter-pack
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+
+rain2.wav
+  "Rain (long, thunder)" by WuxiaScrub
+  Source: https://opengameart.org/content/rain-long-thunder
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+GrenadeRebond.wav
+overHeat.wav
+  0.05 s of silence by Piotr Pełzowski, until the real sound arrives
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
