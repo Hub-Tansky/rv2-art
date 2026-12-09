@@ -275,6 +275,9 @@ textures/ui/weapon-shield	textures/ui/weapon-shield.png	texture	PNG 128×128×32
 textures/ui/weapon-shotgun	textures/ui/weapon-shotgun.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
 textures/ui/weapon-smg	textures/ui/weapon-smg.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
 textures/ui/weapon-sniper	textures/ui/weapon-sniper.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender (bpy) render of the shipped DKO and texture + Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	GUI round 7 / weapon and counter icons (F3, F4), padded 112 to 128
+textures/ui/mouse-left	textures/ui/mouse-left.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
+textures/ui/mouse-middle	textures/ui/mouse-middle.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
+textures/ui/mouse-right	textures/ui/mouse-right.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
 textures/snowflake	textures/snowflake.png	texture	PNG 32×32×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn six-armed flake
 sounds/SMG	sounds/SMG.wav	sound	WAV 1ch 44100 Hz 16-bit 1.14 s	Michael Klier	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC-BY-SA-3.0	https://opengameart.org/content/futuristic-weapons-assault-rifle
 sounds/ChainGun	sounds/ChainGun.wav	sound	WAV 1ch 44100 Hz 16-bit 1.76 s	The Berklee College of Music (Berklee44v13)	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC-BY-3.0	http://www.archive.org/details/Berklee44v13
