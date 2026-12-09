@@ -16,11 +16,11 @@ out.mkdir(parents=True, exist_ok=True)
 SIZE, S = 64, 8  # output px, supersampling
 n = SIZE * S
 W = (255, 255, 255, 255)
-stroke = round(4.5 * S)
+stroke = round(5 * S)
 # body: a tall rounded rectangle centred in the tile
-left, right, top, bottom = 15 * S, 49 * S, 4 * S, 60 * S
-radius = 17 * S
-split = 27 * S  # where the buttons end
+left, right, top, bottom = 12 * S, 52 * S, 2 * S, 62 * S
+radius = 20 * S
+split = 29 * S  # where the buttons end
 cx = n // 2
 
 
@@ -48,7 +48,7 @@ def draw(kind):
     else:
         # middle click: both buttons outlined, the wheel a filled pill standing clear of the middle line
         body(d)
-        ww, wt, wb = 5 * S, 10 * S, 23 * S
+        ww, wt, wb = 5 * S, 9 * S, 24 * S
         d.line([(cx, top), (cx, wt - 3 * S)], fill=W, width=stroke)
         d.line([(cx, wb + 3 * S), (cx, split)], fill=W, width=stroke)
         d.rounded_rectangle([cx - ww, wt, cx + ww, wb], radius=ww, fill=W)
