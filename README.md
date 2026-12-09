@@ -53,7 +53,7 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_WWW/`, rv2-docs `00-inbox/Assets/New-sounds/sounds-licensing-new.md`).
   `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond`, `overHeat`,
   `Button`, `ControlOver`, `Write`, `Chat`, `impact`, `Menu` and `Music` are 0.05 s of silence (`sounds/<name>.wav`) until their
-  sounds arrive, so neither the base pack's placeholders nor BV2 data a player still has underneath play.
+  sounds arrive, so the base pack's placeholders don't play.
 
 ### Adding or replacing a sound
 
