@@ -28,6 +28,8 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   (`fonts/body`, `fonts/body-strong`, OFL-1.1, `fonts/OFL-Barlow.txt`): the interface fonts (game ROBO-263).
 - `textures/ui/`: interface art from GUI round 7 (weapon and counter icons at 128, 32 px glyphs, inset tiles, menu
   background), exported with `src/ui/export_ui.py`, which also draws `textures/snowflake`.
+- `textures/ui/mouse-left`, `mouse-right`, `mouse-middle` (64 px, white on transparent): the mouse button pictograms key chips
+  draw for Mouse1, Mouse2 and Mouse3 (game ROBO-314), drawn by `src/ui/mouse_glyphs.py`; review sheet `src/ui/mouse-glyphs-review.png`.
 - `src/textures/batch3/`: HUD icon masters, contact sheets and the delivered rows; `delivered/` keeps glowTrail and Smoke2 as
   delivered, before they were turned to run along the trail (the game maps a trail's V along it).
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
