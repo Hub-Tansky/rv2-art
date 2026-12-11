@@ -14,6 +14,8 @@ This archive holds the art pack of Robo Violence 2. The game program is a separa
      (main/fonts/OFL.txt).
    - Barlow Semi Condensed (Medium, SemiBold), Copyright 2017 The Barlow Project Authors
      (main/fonts/OFL-Barlow.txt).
+   - Rubik Iso, Copyright 2020 The Rubik Filtered Project Authors
+     (main/fonts/OFL-RubikIso.txt).
 
 3. THE SOUNDS (main/sounds/, rows with a Creative Commons licence in pack.tsv) are by third
    parties under CC0 1.0, CC BY 3.0, CC BY 4.0 or CC BY-SA 3.0, not the art licence; authors,

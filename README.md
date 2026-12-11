@@ -30,6 +30,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   background), exported with `src/ui/export_ui.py`, which also draws `textures/snowflake`.
 - `textures/ui/mouse-left`, `mouse-right`, `mouse-middle` (64 px, white on transparent, by the owner with Codex and Python): the mouse
   button pictograms the Welcome screen's key chips draw for Mouse1, Mouse2 and Mouse3 (game ROBO-314); review sheet `src/ui/mouse-glyphs-review.png`.
+- `fonts/RubikIso-Regular.ttf` (`fonts/spray`, OFL-1.1, `fonts/OFL-RubikIso.txt`) and `textures/effects/spray_paint`, `spray_wear`,
+  `spray_marks`: wall sprays (game ROBO-297). Masters in `src/textures/map-c/`: C01 paint sheet v1, the owner's v2 handoff
+  (sentences, marks atlas, manifest, preview), export contact sheet and report; cut by rv2-docs `map-art-round-c/tools/export_map_c.py`.
 - `src/textures/batch3/`: HUD icon masters, contact sheets and the delivered rows; `delivered/` keeps glowTrail and Smoke2 as
   delivered, before they were turned to run along the trail (the game maps a trail's V along it).
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
@@ -100,3 +103,5 @@ Never delete or replace a published release: installed games keep using its URL 
 | 17 | Pack 16 with wall-top pipe and cable ends joined onto their runs in all four map looks: the ends were drawn at another height, thickness and shading than the runs, so every run showed a step at its ends; now every joint sits under a collar, with no cross-fades (`join_runs.py`) |
 | 18 | Pack 17 with approved wall-top replacements (ROBO-311): Winter Coming shovel, one cross-lashed crate and staggered sandbags; Scrap Deck overhead exhaust pipe and its smoke loop `textures/effects/exhaust_smoke_atlas` |
 | 19 | Pack 18 plus 41 game sounds from batches 2 to 5 under their Creative Commons licences (`sounds/CREDITS.txt`), and silence for `GrenadeRebond`, `overHeat`, the five menu sounds and both music tracks until their sounds arrive (game ROBO-312) |
+| 20 | Pack 19 plus mouse button pictograms for the key chips (game ROBO-314) |
+| 21 | Pack 20 plus wall sprays (game ROBO-297): Rubik Iso font (`fonts/spray`, OFL-1.1), spray paint bands and drips, a wear mask, and the owner's 9 wall marks |

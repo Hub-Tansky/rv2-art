@@ -1,0 +1,23 @@
+cell 0: coverage 0.056, seam L-R 1.25, top/bottom alpha 0.00 ok
+cell 1: coverage 0.163, seam L-R 0.88, top/bottom alpha 0.00 ok
+cell 2: coverage 0.033, seam L-R 0.21, top/bottom alpha 0.00 ok
+cell 3: coverage 0.018, seam L-R 0.37, top/bottom alpha 0.00 ok
+cell 4: coverage 0.169, seam L-R 1.00, seam T-B 1.11 ok
+cell 5: coverage 0.058, seam L-R 1.66, seam T-B 0.81 ok
+cell 6: coverage 0.332, seam L-R 0.81, seam T-B 1.06 ok
+cell 7: coverage 0.228, seam L-R 0.97, seam T-B 1.24 ok
+C01 pixels with an RGB spread > 6: 0.11 % (limit 0.5 %) ok
+spray_wear: coverage 0.664, seams 0.90 / 1.11
+marks atlas (1024, 1024), 9 marks
+marks RGB white where painted: ok
+mark 0 08-truce-ring: coverage 0.15, edge alpha 0 ok
+mark 1 14-crossing-traces: coverage 0.13, edge alpha 0 ok
+mark 2 15-quartered-flywheel: coverage 0.17, edge alpha 0 ok
+mark 3 19-isolated-core: coverage 0.15, edge alpha 0 ok
+mark 4 r03-rebel-pennant: coverage 0.18, edge alpha 0 ok
+mark 5 r05-barricade-bloom: coverage 0.20, edge alpha 0 ok
+mark 6 r12-blind-camera: coverage 0.19, edge alpha 0 ok
+mark 7 r19-riot-star: coverage 0.17, edge alpha 0 ok
+mark 8 r26-broken-command: coverage 0.22, edge alpha 0 ok
+sentences: 17 lines, sha256 matches manifest: ok
+RESULT: all checks pass

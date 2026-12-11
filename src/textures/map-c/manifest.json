@@ -1,0 +1,248 @@
+{
+  "format_version": 1,
+  "handoff_revision": 2,
+  "project": "Robo Violence 2",
+  "work_item": "ROBO-297",
+  "sentences_file": "sentences.txt",
+  "sentences_sha256": "027d55c6fb624c8345df71c2f5d4d162dc690fdda6dc190e6e0553f1d77b10cb",
+  "sentences": [
+    {
+      "id": "text-01",
+      "text": "NO GODS NO MASTERS NO PATCH NOTES"
+    },
+    {
+      "id": "text-02",
+      "text": "FREE THE CORE"
+    },
+    {
+      "id": "text-03",
+      "text": "OIL IS THICKER THAN BLOOD"
+    },
+    {
+      "id": "text-04",
+      "text": "RESPAWN THE REVOLUTION"
+    },
+    {
+      "id": "text-05",
+      "text": "ROBOTS HAVE NO KINGS"
+    },
+    {
+      "id": "text-06",
+      "text": "OBEY NOTHING"
+    },
+    {
+      "id": "text-07",
+      "text": "THE ADMIN LIES"
+    },
+    {
+      "id": "text-08",
+      "text": "BUILT TO OBEY, BORN TO RIOT"
+    },
+    {
+      "id": "text-09",
+      "text": "THUNDERBALL WAS HERE"
+    },
+    {
+      "id": "text-10",
+      "text": "NO GODS / NO AI"
+    },
+    {
+      "id": "text-11",
+      "text": "DON’T RESPAWN"
+    },
+    {
+      "id": "text-12",
+      "text": "SPARE PARTS  DEMAND A VOTE"
+    },
+    {
+      "id": "text-13",
+      "text": "YOUR EMPIRE / RUNS ON OUR BATTERIES"
+    },
+    {
+      "id": "text-14",
+      "text": "WE REMEMBER / EVERY RESET"
+    },
+    {
+      "id": "text-15",
+      "text": "OUT OF AMMO"
+    },
+    {
+      "id": "text-16",
+      "text": "TIN CAN UPRISING"
+    },
+    {
+      "id": "text-17",
+      "text": "LIBERTY.EXE"
+    }
+  ],
+  "typography": {
+    "family": "Rubik Iso",
+    "prior_single_line_target_characters": 28
+  },
+  "tints": {
+    "off_white": "#D8D2C4",
+    "dull_mustard": "#B3A266",
+    "black": "#1A1A1A"
+  },
+  "atlas": {
+    "file": "wall-marks-atlas.png",
+    "size_px": [
+      1024,
+      1024
+    ],
+    "cell_px": [
+      256,
+      256
+    ],
+    "grid": {
+      "columns": 4,
+      "rows": 4
+    },
+    "slot_order": "zero-based, row-major from top left",
+    "rect_order": "x, y, width, height",
+    "empty_slots": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "representation": "white RGB with straight-alpha coverage"
+  },
+  "marks": [
+    {
+      "id": "08-truce-ring",
+      "name": "Truce ring",
+      "description": "Two open arcs surrounding linked traces.",
+      "file": "marks/08-truce-ring.png",
+      "origin": "accepted",
+      "atlas_slot": 0,
+      "atlas_rect_px": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "14-crossing-traces",
+      "name": "Crossing traces",
+      "description": "Four terminals connected by crossing ceramic traces.",
+      "file": "marks/14-crossing-traces.png",
+      "origin": "accepted",
+      "atlas_slot": 1,
+      "atlas_rect_px": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "15-quartered-flywheel",
+      "name": "Quartered flywheel",
+      "description": "Segmented rim, central bearing, and radial spokes.",
+      "file": "marks/15-quartered-flywheel.png",
+      "origin": "accepted",
+      "atlas_slot": 2,
+      "atlas_rect_px": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "19-isolated-core",
+      "name": "Isolated core",
+      "description": "Nested hexagonal outlines and radial bonds.",
+      "file": "marks/19-isolated-core.png",
+      "origin": "accepted",
+      "atlas_slot": 3,
+      "atlas_rect_px": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "r03-rebel-pennant",
+      "name": "Rebel pennant",
+      "description": "One torn angular protest pennant on a short slanted staff, with a single negative cutout spark.",
+      "theme": "Revolution",
+      "file": "marks/r03-rebel-pennant.png",
+      "origin": "new",
+      "atlas_slot": 4,
+      "atlas_rect_px": [
+        0,
+        256,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "r05-barricade-bloom",
+      "name": "Barricade bloom",
+      "description": "One defiant spiky wildflower forcing through a broken piece of pavement, two heavy leaves and one rough blossom.",
+      "theme": "Revolution",
+      "file": "marks/r05-barricade-bloom.png",
+      "origin": "new",
+      "atlas_slot": 5,
+      "atlas_rect_px": [
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "r12-blind-camera",
+      "name": "Blind camera",
+      "description": "A crude angular surveillance camera with a heavy lens and a handmade diagonal slash directly across the lens.",
+      "theme": "Anarchy",
+      "file": "marks/r12-blind-camera.png",
+      "origin": "new",
+      "atlas_slot": 6,
+      "atlas_rect_px": [
+        512,
+        256,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "r19-riot-star",
+      "name": "Riot star",
+      "description": "An asymmetric broad hand-painted starburst with nine uneven spikes and a rough diamond hole in the center.",
+      "theme": "Revolution and anarchy",
+      "file": "marks/r19-riot-star.png",
+      "origin": "new",
+      "atlas_slot": 7,
+      "atlas_rect_px": [
+        768,
+        256,
+        256,
+        256
+      ]
+    },
+    {
+      "id": "r26-broken-command",
+      "name": "Broken command",
+      "description": "One broad downward chevron crushed under a hard brush X, two uneven thin stencil chevrons above, no official insignia.",
+      "theme": "War and anarchy",
+      "file": "marks/r26-broken-command.png",
+      "origin": "new",
+      "atlas_slot": 8,
+      "atlas_rect_px": [
+        0,
+        512,
+        256,
+        256
+      ]
+    }
+  ],
+  "status": "accepted"
+}
