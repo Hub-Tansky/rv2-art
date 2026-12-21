@@ -69,7 +69,7 @@ equip.wav
   "Generic Game Pick Up" by IENBA
   Source: https://freesound.org/s/831642/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Changes: third of the four sounds only, 3.78 to 4.14 s, silence trimmed, 40 ms fade out
+  Changes: second of the four sounds only, 1.90 to 2.17 s, silence trimmed, 40 ms fade out
 
 hit1.wav
   "Thud 2.wav" by nebulasnails
