@@ -1,9 +1,9 @@
 Sounds in this pack (pack/main/sounds/, rows with a Creative Commons licence in pack.tsv)
 
 These sounds are not under the Robo Violence 2 Art Licence. Each keeps the licence of its source, below.
-Changes made to every file: converted to WAV, mono, 16-bit, 44100 Hz (tools/convert-sound.sh); other changes are
-named per file. GrenadeRebond, overHeat, Button, ControlOver, Write, Chat, impact, Menu and Music are
-silence (CC0) until their sounds arrive.
+Changes made to every WAV file: converted to WAV, mono, 16-bit, 44100 Hz (tools/convert-sound.sh); other changes are
+named per file. GrenadeRebond, overHeat, Button, ControlOver, Write, Chat and impact are silence (CC0) until their
+sounds arrive.
 
 SMG.wav
   "Futuristic Weapons: Assault Rifle" by Michael Klier
@@ -66,9 +66,10 @@ shield.wav
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
 equip.wav
-  "equip.mp3" by Loyalty_Freak_Music
-  Source: https://freesound.org/s/407481/
+  "Generic Game Pick Up" by IENBA
+  Source: https://freesound.org/s/831642/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: third of the four sounds only, 3.78 to 4.14 s, silence trimmed, 40 ms fade out
 
 hit1.wav
   "Thud 2.wav" by nebulasnails
@@ -178,6 +179,7 @@ ftook.wav
   "slap.wav" by VitaWrap
   Source: https://freesound.org/s/208432/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: leading silence trimmed
 
 etook.wav
   "Alarm Siren.wav" by mirkosukovic
@@ -193,11 +195,13 @@ cheerRedTeam.wav
   "Applause" by Blender Foundation (apricot.blender.org)
   Source: https://opengameart.org/content/applause
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: twice the amplitude (+6 dB), peaks limited to -1 dBFS
 
 cheerBlueTeam.wav
   "Applause" by Blender Foundation (apricot.blender.org)
   Source: https://opengameart.org/content/applause
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: twice the amplitude (+6 dB), peaks limited to -1 dBFS
 
 lava.wav
   "Lava Loop" by Blender Foundation (apricot.blender.org), submitted by Lamoot
@@ -220,7 +224,17 @@ ControlOver.wav
 Write.wav
 Chat.wav
 impact.wav
-Menu.wav
-Music.wav
   0.05 s of silence by Piotr Pełzowski, until the real sound arrives
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+Menu.ogg
+  "Act of War" by Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)
+  Source: https://opengameart.org/content/act-of-war
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: none (OGG Vorbis stereo 44100 Hz as delivered)
+
+Music.ogg
+  "Electronic War" track 1 ("1.mp3") by Alexandr Zhelanov (https://soundcloud.com/alexandr-zhelanov)
+  Source: https://opengameart.org/content/electronic-war-more-music-inside
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: converted from MP3 to OGG Vorbis stereo 44100 Hz (ffmpeg libvorbis, quality 5)
