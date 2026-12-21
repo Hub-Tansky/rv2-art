@@ -55,9 +55,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   included): the game sounds, batches 2 to 5 (game ROBO-312). They are **not** under the art licence: each keeps its source's
   Creative Commons licence (CC0-1.0, CC-BY-3.0, CC-BY-4.0 or CC-BY-SA-3.0), named in its `pack.tsv` row with author and
   source, and credited in `sounds/CREDITS.txt` (`check-licence-rows.py` requires the entry). Masters and the licence list
-  stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_WWW/`, rv2-docs `00-inbox/Assets/New-sounds/sounds-licensing-new.md`).
+  stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_try2/`, rv2-docs `20-product/game assets/New-sounds/sounds-licensing-try2.md`).
   `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond`, `overHeat`,
-  `Button`, `ControlOver`, `Write`, `Chat`, `impact`, `Menu` and `Music` are 0.05 s of silence (`sounds/<name>.wav`) until their
+  `Button`, `ControlOver`, `Write`, `Chat` and `impact` are 0.05 s of silence (`sounds/<name>.wav`) until their
   sounds arrive, so the base pack's placeholders don't play.
 
 ### Adding or replacing a sound
@@ -105,3 +105,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 19 | Pack 18 plus 41 game sounds from batches 2 to 5 under their Creative Commons licences (`sounds/CREDITS.txt`), and silence for `GrenadeRebond`, `overHeat`, the five menu sounds and both music tracks until their sounds arrive (game ROBO-312) |
 | 20 | Pack 19 plus mouse button pictograms for the key chips (game ROBO-314) |
 | 21 | Pack 20 plus wall sprays (game ROBO-297): Rubik Iso font (`fonts/spray`, OFL-1.1), spray paint bands and drips, a wear mask, and the owner's 9 wall marks |
+| 22 | Pack 21 with sound round 2: menu music `Menu.ogg` and in-game music `Music.ogg` (Alexandr Zhelanov, CC BY 3.0) replace their silence, a new `equip` pickup sound, a new `ftook` take, and both team cheers twice as loud |
