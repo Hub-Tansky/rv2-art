@@ -1,0 +1,12 @@
+Three bundled maps, including overrides, before lighting and prop overlays
+Quarter joins: 0 unequal / 374272 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Same-height cells: 0 unequal / 409088 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Pillar inset: 0 unequal / 32000 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+256 neighbourhoods, automatic picks
+Quarter joins: 0 unequal / 110592 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Same-height cells: 0 unequal / 65536 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Pillar inset: 0 unequal / 0 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+256 neighbourhoods, editor-forced pillars at centre and neighbour
+Quarter joins: 0 unequal / 15872 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Same-height cells: 0 unequal / 65536 sampled pixel pairs, peak 0, mean absolute RGB difference 0
+Pillar inset: 0 unequal / 135168 sampled pixel pairs, peak 0, mean absolute RGB difference 0
