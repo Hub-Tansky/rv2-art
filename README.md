@@ -48,6 +48,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   Masters in `src/`, fitted cells in `cells/`; `tools/build-atlases.py` patches only those cells into a pack's atlases
   (re-run it after any `export_map_b.py` re-export). `textures/effects/exhaust_smoke_atlas` (1024x512, 8 x 4 frames of 128,
   16 fps, straight alpha, metadata `src/exhaust_smoke_atlas.json`) is the smoke loop the game draws over that pipe.
+- `src/textures/winter-ice-crust/` (ROBO-367): the owner's Ice Crust v2 handoff for Winter Coming `wall_*` and `tex_wall_center`:
+  snow masters, notes, checksums and an optional game patch (ROBO-368). It replaces those round A and B exports: copy the
+  textures back after any `export_map_a.py`, `export_map_b.py` or `build-atlases.py` re-run.
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
@@ -106,3 +109,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 20 | Pack 19 plus mouse button pictograms for the key chips (game ROBO-314) |
 | 21 | Pack 20 plus wall sprays (game ROBO-297): Rubik Iso font (`fonts/spray`, OFL-1.1), spray paint bands and drips, a wear mask, and the owner's 9 wall marks |
 | 22 | Pack 21 with sound round 2: menu music `Menu.ogg` and in-game music `Music.ogg` (Alexandr Zhelanov, CC BY 3.0) replace their silence, a new `equip` pickup sound, a new `ftook` take, and both team cheers twice as loud |
+| 23 | Pack 22 with new Winter Coming walls (ROBO-367): the owner's Ice Crust v2 snow on wall tops, sides, trims, decals and props, white instead of grey, with rims and corners that join; the roof vent light is gone, because it burned out to a white block on the snow |

@@ -1,0 +1,15 @@
+--- a/game/src/MapRender.cpp
++++ b/game/src/MapRender.cpp
+@@ -673,7 +673,11 @@
+ 			{
+ 				builder.bind(CMaterial(tex_piece[bv2::PIECE_TOP_PILLAR], CMaterial::BLEND_NONE, true));
+ 				const float RIM = 0.125f;
+-				const float u0 = g.at(i - 1, j) < hh ? RIM : 0, u1 = g.at(i + 1, j) < hh ? 1 - RIM : 1;
++				// An editor-forced pillar can overlap a diagonal drop. Preserve its inner rim as well.
++				const bool winter = mapLook() == bv2::LOOK_WINTER_COMING;
++				auto inner = [&](int q) { return winter && w.quarters[q].piece == TOP_CORNER_IN; };
++				const float u0 = g.at(i - 1, j) < hh || inner(0) || inner(3) ? RIM : 0;
++				const float u1 = g.at(i + 1, j) < hh || inner(1) || inner(2) ? 1 - RIM : 1;
+ 				const float v0 = g.at(i, j - 1) < hh ? RIM : 0, v1 = g.at(i, j + 1) < hh ? 1 - RIM : 1;
+ 				const float c[4][2] = {{u0, v0}, {u1, v0}, {u1, v1}, {u0, v1}};
+ 				float p[4][3], uv[4][2], sh[4];
