@@ -12,10 +12,16 @@ SMG.wav
   Changes: level -6.4 dB, rumble below 60 Hz removed, cut to 0.5 s
 
 ChainGun.wav
-  "fake_gunfire_1" by The Berklee College of Music (Berklee44v13)
-  Source: http://www.archive.org/details/Berklee44v13
-  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-  Changes: cut to one shot of the burst, level +6.3 dB with a limiter
+  "50 cal shot.wav" by ajhartman42295
+  Source: https://freesound.org/s/668071/
+  "large machine gun" by SamsterBirdies
+  Source: https://freesound.org/s/377246/
+  "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
+  Source: https://opengameart.org/content/the-free-firearm-sound-library
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: a .50 cal shot, an AK-47 shot, a machine gun shot and a metal impact slowed down and layered with a synthesised thump
 
 DualMachineGun.wav
   "Machine Gun 001 - loop.ogg" by pgi
@@ -30,10 +36,14 @@ Shotgun.wav
   Changes: level -4.7 dB
 
 Sniper.wav
-  "Rifle Gun Shot 02.wav" by LilMati
-  Source: https://freesound.org/s/484036/
+  "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
+  Source: https://opengameart.org/content/the-free-firearm-sound-library
+  "Single Gunshot 2.wav" by morganpurkis
+  Source: https://freesound.org/s/370304/
+  "SemiAutoRifleShot.wav" by SuperPhat
+  Source: https://freesound.org/s/421710/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Changes: level -5.7 dB, silent end cut
+  Changes: Mosin Nagant and Tikka shots slowed down and layered with a synthesised thump; the echo is made from the other shots
 
 Bazooka.wav
   "Die for the Empire sound effects (submitted by TheBlackSword)" by dklon, Tiny Worlds, Ambrosia Software, Jalastrom, Little Robot Sound Factory, Bart, copyc4t, Ecrivain, TheBlackSword
@@ -77,16 +87,20 @@ equip.wav
   Changes: second of the four sounds only, 1.90 to 2.17 s, silence trimmed, 40 ms fade out
 
 hit1.wav
-  "Thud 2.wav" by nebulasnails
-  Source: https://freesound.org/s/405537/
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  "RPG Audio" by Kenney
+  Source: https://kenney.nl/assets/rpg-audio
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Changes: late start cut, level +8 dB with a limiter, rumble below 70 Hz removed
+  Changes: a plate impact and a metal latch layered with a synthesised thump
 
 hit2.wav
-  "thud.wav" by xggw
-  Source: https://freesound.org/s/339114/
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  "RPG Audio" by Kenney
+  Source: https://kenney.nl/assets/rpg-audio
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Changes: leading silence and tail cut, limiter, rumble below 70 Hz removed
+  Changes: a plate impact and a metal latch layered with a synthesised thump
 
 hit.wav
   "Thud1.wav" by nebulasnails
@@ -95,20 +109,32 @@ hit.wav
   Changes: level +5.8 dB, cut to 0.2 s
 
 BaboCreve1.wav
-  "Smashing head on wall" by pfranzen
-  Source: https://freesound.org/s/377157/
-  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  "Sci-fi Sounds" by Kenney
+  Source: https://kenney.nl/assets/sci-fi-sounds
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  "RPG Audio" by Kenney
+  Source: https://kenney.nl/assets/rpg-audio
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: an explosion, metal and glass impacts and a pot layered with synthesised sparks
 
 BaboCreve2.wav
-  "HEAVY_SMASH_001.wav" by JoelAudio
-  Source: https://freesound.org/s/135453/
-  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  "Sci-fi Sounds" by Kenney
+  Source: https://kenney.nl/assets/sci-fi-sounds
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: an explosion and metal impacts layered with synthesised sparks
 
 BaboCreve3.wav
-  "HEAVY_SMASH_001.wav" by JoelAudio
-  Source: https://freesound.org/s/135453/
-  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-  Changes: temporary copy of BaboCreve2
+  "Sci-fi Sounds" by Kenney
+  Source: https://kenney.nl/assets/sci-fi-sounds
+  "Impact Sounds" by Kenney
+  Source: https://kenney.nl/assets/impact-sounds
+  "RPG Audio" by Kenney
+  Source: https://kenney.nl/assets/rpg-audio
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: an explosion, metal impacts and a pot layered with synthesised sparks
 
 Explosion1.wav
   "Rumble Explosion" by Michel Baradari (apollo-music.de), submitted by qubodup
