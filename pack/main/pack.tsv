@@ -283,7 +283,7 @@ textures/ui/mouse-left	textures/ui/mouse-left.png	texture	PNG 64×64×32	Piotr P
 textures/ui/mouse-middle	textures/ui/mouse-middle.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
 textures/ui/mouse-right	textures/ui/mouse-right.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
 textures/snowflake	textures/snowflake.png	texture	PNG 32×32×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn six-armed flake
-sounds/SMG	sounds/SMG.wav	sound	WAV 1ch 44100 Hz 16-bit 0.50 s	Michael Klier	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC-BY-SA-3.0	https://opengameart.org/content/futuristic-weapons-assault-rifle
+sounds/SMG	sounds/SMG.wav	sound	WAV 1ch 44100 Hz 16-bit 0.55 s	Ben Jaszczak et al.	layered from the sources in sounds/CREDITS.txt with numpy and scipy	CC0-1.0	https://opengameart.org/content/the-free-firearm-sound-library
 sounds/ChainGun	sounds/ChainGun.wav	sound	WAV 1ch 44100 Hz 16-bit 0.42 s	ajhartman42295, SamsterBirdies, Ben Jaszczak et al., Kenney	layered from the sources in sounds/CREDITS.txt with numpy and scipy	CC0-1.0	https://freesound.org/s/668071/
 sounds/DualMachineGun	sounds/DualMachineGun.wav	sound	WAV 1ch 44100 Hz 16-bit 0.30 s	pgi	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC0-1.0	https://freesound.org/s/212602/
 sounds/Shotgun	sounds/Shotgun.wav	sound	WAV 1ch 44100 Hz 16-bit 0.75 s	Michael Klier	converted to WAV mono 16-bit 44100 Hz with tools/convert-sound.sh (ffmpeg)	CC-BY-SA-3.0	https://opengameart.org/content/futuristic-shotgun

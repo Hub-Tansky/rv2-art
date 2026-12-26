@@ -6,10 +6,10 @@ named per file. GrenadeRebond, overHeat, Button, ControlOver, Write, Chat and im
 sounds arrive.
 
 SMG.wav
-  "Futuristic Weapons: Assault Rifle" by Michael Klier
-  Source: https://opengameart.org/content/futuristic-weapons-assault-rifle
-  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
-  Changes: level -6.4 dB, rumble below 60 Hz removed, cut to 0.5 s
+  "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
+  Source: https://opengameart.org/content/the-free-firearm-sound-library
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: an AK-47 and a PPSh shot slowed down and layered with a synthesised thump and a short synthesised echo
 
 ChainGun.wav
   "50 cal shot.wav" by ajhartman42295
