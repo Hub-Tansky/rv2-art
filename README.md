@@ -54,19 +54,18 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `src/models/<name>/`: Blender sources, glTF exports and top-down comparisons of those models. Not in the release.
   `src/models/batch2-README.md` lists the weapon attachment dummies (`flash<n>`, `eject<n>`) and animated frames.
 
-- `pack/main/sounds/<name>.wav` (WAV mono 16-bit 44100 Hz, the base pack's file names, `Siren.WAV` and `knifes.wav`
-  included): the game sounds, batches 2 to 5 (game ROBO-312). They are **not** under the art licence: each keeps its source's
+- `pack/main/sounds/<name>.ogg` (OGG Vorbis mono 44100 Hz, the base pack's file names): the game sounds, batches 2 to 5 (game ROBO-312). They are **not** under the art licence: each keeps its source's
   Creative Commons licence (CC0-1.0, CC-BY-3.0, CC-BY-4.0 or CC-BY-SA-3.0), named in its `pack.tsv` row with author and
   source, and credited in `sounds/CREDITS.txt` (`check-licence-rows.py` requires the entry). Masters and the licence list
   stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_try2/`, rv2-docs `20-product/game assets/New-sounds/sounds-licensing-try2.md`).
   `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond`, `overHeat`,
-  `Button`, `ControlOver`, `Write`, `Chat` and `impact` are 0.05 s of silence (`sounds/<name>.wav`) until their
+  `Button`, `ControlOver`, `Write`, `Chat` and `impact` are 0.05 s of silence (`sounds/<name>.ogg`) until their
   sounds arrive, so the base pack's placeholders don't play.
 
 ### Adding or replacing a sound
 
-1. `tools/convert-sound.sh <source> pack/main/sounds/<name>.wav` (any format ffmpeg reads; a third argument is an ffmpeg
-   filter, e.g. `atrim=0.10:0.55`). Music is copied in as delivered, OGG stereo 44100 Hz, as `sounds/Menu.ogg` and `sounds/Music.ogg`; delete the silent `.wav`.
+1. `tools/convert-sound.sh <source> pack/main/sounds/<name>.ogg` (any format ffmpeg reads; a third argument is an ffmpeg
+   filter, e.g. `atrim=0.10:0.55`). Music is copied in as delivered, OGG stereo 44100 Hz, as `sounds/Menu.ogg` and `sounds/Music.ogg`.
 2. In `pack/main/pack.tsv` add or edit the row: id `sounds/<name>` (the base pack's id), file, `sound`, format, author, tool,
    licence (SPDX id), source URL. For a silence row replace file, format, author, tool, licence and source.
 3. In `pack/main/sounds/CREDITS.txt` add or edit the entry: file name, title and author, source, licence, changes.
@@ -112,3 +111,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 23 | Pack 22 with new Winter Coming walls (ROBO-367): the owner's Ice Crust v2 snow on wall tops, sides, trims, decals and props, white instead of grey, with rims and corners that join; the roof vent light is gone, because it burned out to a white block on the snow |
 | 24 | Pack 23 with gun and hit levels rebalanced (ROBO-412): `hit` and `hit1` louder, `hit2` starts at once (it had 0.24 s of silence), `SMG`, `Sniper`, `Shotgun` and `DualMachineGun` 5 to 8 dB quieter, `ChainGun` one shot instead of a whole burst per shot; same recordings |
 | 25 | Pack 24 with new sounds (ROBO-415): a heavier `ChainGun`, a deeper `SMG` with a longer tail, a `Sniper` with a returning echo, metallic `hit1` and `hit2`, and three different `BaboCreve` deaths, all layered from CC0 recordings |
+| 26 | Pack 25 with every sound as OGG instead of WAV (game ROBO-392, same recordings), without the unused `BombMark` texture (game ROBO-377) |
