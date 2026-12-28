@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Puts the wall-base grime masters into the floor decal atlases (ROBO-444). Needs Pillow and numpy.
+"""Puts the wall-base grime masters into the floor and wall decal atlases (ROBO-444). Needs Pillow and numpy.
 
 Usage: python3 src/textures/floor-grime/patch_decals.py pack/main/textures/themes
-Replaces only cell 11 (<look>-edge.png) and cell 12 (<look>-corner.png) of each look's floor_decals.png.
-Re-run it after any export_map_a.py re-export.
+Replaces only cell 11 (<look>-edge.png) and cell 12 (<look>-corner.png) of each look's floor_decals.png, and cell 11
+(<look>-edge.png) of its wall_decals.png. Re-run it after any export_map_a.py re-export.
 """
 import sys
 from pathlib import Path
@@ -13,7 +13,10 @@ from PIL import Image
 
 LOOKS = ("wasteland", "foundry", "winter-coming", "scrap-deck")
 CELL = 256
-CELLS = {"edge": (2, 3), "corner": (3, 0)}  # master: (row, column)
+CELLS = {  # atlas: {master: (row, column)}
+    "floor_decals.png": {"edge": (2, 3), "corner": (3, 0)},
+    "wall_decals.png": {"edge": (2, 3)},
+}
 
 
 def shrink(path):
@@ -31,12 +34,13 @@ def shrink(path):
 def main(themes):
     here = Path(__file__).resolve().parent
     for look in LOOKS:
-        atlas = Path(themes) / look / "floor_decals.png"
-        px = np.array(Image.open(atlas).convert("RGBA"))
-        for name, (row, col) in CELLS.items():
-            px[row * CELL:(row + 1) * CELL, col * CELL:(col + 1) * CELL] = shrink(here / f"{look}-{name}.png")
-        Image.fromarray(px).save(atlas, optimize=True)
-        print(f"{look}: cells 11 and 12 patched")
+        for name, cells in CELLS.items():
+            atlas = Path(themes) / look / name
+            px = np.array(Image.open(atlas).convert("RGBA"))
+            for master, (row, col) in cells.items():
+                px[row * CELL:(row + 1) * CELL, col * CELL:(col + 1) * CELL] = shrink(here / f"{look}-{master}.png")
+            Image.fromarray(px).save(atlas, optimize=True)
+            print(f"{look}/{name}: {', '.join(cells)} patched")
 
 
 if __name__ == "__main__":

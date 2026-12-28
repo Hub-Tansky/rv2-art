@@ -39,7 +39,8 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
   (round A, ROBO-291), new ids the game assembles by neighbours (ROBO-292, ROBO-293); `tex_*` stay. Sheets as generated,
   contact sheets and mock maps in `src/textures/map-a/`.
-- `src/textures/floor-grime/` (ROBO-444): the owner's masters for `floor_decals` cells 11 (grime along a wall) and 12 (grime in a corner);
+- `src/textures/floor-grime/` (ROBO-444): the owner's masters for `floor_decals` cells 11 (grime along a wall) and 12 (grime in a corner),
+  and `wall_decals` cell 11 (grime at the foot of a wall face);
   `patch_decals.py` puts them into the atlases. Re-run it after any `export_map_a.py` re-export.
 - `textures/themes/<look>/wall_props` (RGBA 4x4) and `glow_sprites` (RGB 4x4, light on black, drawn additively), and
   `textures/effects/ember`, `smoke_soft`, `steam`, `dust` (128): map art round B (ROBO-294), used by map lighting
@@ -116,3 +117,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 25 | Pack 24 with new sounds (ROBO-415): a heavier `ChainGun`, a deeper `SMG` with a longer tail, a `Sniper` with a returning echo, metallic `hit1` and `hit2`, and three different `BaboCreve` deaths, all layered from CC0 recordings |
 | 26 | Pack 25 with every sound as OGG instead of WAV (game ROBO-392, same recordings), without the unused `BombMark` texture (game ROBO-377) |
 | 27 | Pack 26 with new wall-base grime on the floor (ROBO-444): the old strips ended in hard vertical edges and, in three looks, stopped short of the wall, so single floor plates looked like dark tiles; the new ones fade out and touch the wall |
+| 28 | Pack 27 with the same new grime at the foot of the wall faces (ROBO-444): the old strips there also ended in hard vertical edges, so parts of a wall base looked like dark blocks |
