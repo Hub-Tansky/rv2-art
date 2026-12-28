@@ -1,17 +1,17 @@
 Sounds in this pack (pack/main/sounds/, rows with a Creative Commons licence in pack.tsv)
 
 These sounds are not under the Robo Violence 2 Art Licence. Each keeps the licence of its source, below.
-Changes made to every WAV file: converted to WAV, mono, 16-bit, 44100 Hz (tools/convert-sound.sh); other changes are
+Changes made to every mono file: converted to OGG Vorbis, mono, 44100 Hz (tools/convert-sound.sh); other changes are
 named per file. GrenadeRebond, overHeat, Button, ControlOver, Write, Chat and impact are silence (CC0) until their
 sounds arrive.
 
-SMG.wav
+SMG.ogg
   "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
   Source: https://opengameart.org/content/the-free-firearm-sound-library
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: an AK-47 and a PPSh shot slowed down and layered with a synthesised thump and a short synthesised echo
 
-ChainGun.wav
+ChainGun.ogg
   "50 cal shot.wav" by ajhartman42295
   Source: https://freesound.org/s/668071/
   "large machine gun" by SamsterBirdies
@@ -23,19 +23,19 @@ ChainGun.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: a .50 cal shot, an AK-47 shot, a machine gun shot and a metal impact slowed down and layered with a synthesised thump
 
-DualMachineGun.wav
+DualMachineGun.ogg
   "Machine Gun 001 - loop.ogg" by pgi
   Source: https://freesound.org/s/212602/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: level -8.2 dB
 
-Shotgun.wav
+Shotgun.ogg
   "Futuristic Shotgun" by Michael Klier
   Source: https://opengameart.org/content/futuristic-shotgun
   Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
   Changes: level -4.7 dB
 
-Sniper.wav
+Sniper.ogg
   "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
   Source: https://opengameart.org/content/the-free-firearm-sound-library
   "Single Gunshot 2.wav" by morganpurkis
@@ -45,48 +45,48 @@ Sniper.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: Mosin Nagant and Tikka shots slowed down and layered with a synthesised thump; the echo is made from the other shots
 
-Bazooka.wav
+Bazooka.ogg
   "Die for the Empire sound effects (submitted by TheBlackSword)" by dklon, Tiny Worlds, Ambrosia Software, Jalastrom, Little Robot Sound Factory, Bart, copyc4t, Ecrivain, TheBlackSword
   Source: https://opengameart.org/content/die-for-the-empire-sound-effects-lasers-bombs-explosions-bullets
   Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 
-Grenade.wav
+Grenade.ogg
   "sfx_throw" by Blender Foundation (apricot.blender.org)
   Source: https://opengameart.org/content/sfxthrow
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-FlameThrower.wav
+FlameThrower.ogg
   "Fire Flame Burner" by qubodup
   Source: https://freesound.org/s/176724/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-PhotonRifle.wav
+PhotonRifle.ogg
   "synth_laser1" by The Berklee College of Music (Berklee44v13)
   Source: http://www.archive.org/details/Berklee44v13
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-Siren.WAV
+Siren.ogg
   "alarm.wav" by BigDino1995
   Source: https://freesound.org/s/697632/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-knifes.wav
+knifes.ogg
   "knifesharpener1" by The Berklee College of Music (Berklee44v13), submitted by qubodup
   Source: http://www.archive.org/details/Berklee44v13
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-shield.wav
+shield.ogg
   "Resonant_FM_laser2" by The Berklee College of Music (Berklee44v13)
   Source: http://www.archive.org/details/Berklee44v13
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-equip.wav
+equip.ogg
   "Generic Game Pick Up" by IENBA
   Source: https://freesound.org/s/831642/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: second of the four sounds only, 1.90 to 2.17 s, silence trimmed, 40 ms fade out
 
-hit1.wav
+hit1.ogg
   "Impact Sounds" by Kenney
   Source: https://kenney.nl/assets/impact-sounds
   "RPG Audio" by Kenney
@@ -94,7 +94,7 @@ hit1.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: a plate impact and a metal latch layered with a synthesised thump
 
-hit2.wav
+hit2.ogg
   "Impact Sounds" by Kenney
   Source: https://kenney.nl/assets/impact-sounds
   "RPG Audio" by Kenney
@@ -102,13 +102,13 @@ hit2.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: a plate impact and a metal latch layered with a synthesised thump
 
-hit.wav
+hit.ogg
   "Thud1.wav" by nebulasnails
   Source: https://freesound.org/s/405539/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: level +5.8 dB, cut to 0.2 s
 
-BaboCreve1.wav
+BaboCreve1.ogg
   "Sci-fi Sounds" by Kenney
   Source: https://kenney.nl/assets/sci-fi-sounds
   "Impact Sounds" by Kenney
@@ -118,7 +118,7 @@ BaboCreve1.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: an explosion, metal and glass impacts and a pot layered with synthesised sparks
 
-BaboCreve2.wav
+BaboCreve2.ogg
   "Sci-fi Sounds" by Kenney
   Source: https://kenney.nl/assets/sci-fi-sounds
   "Impact Sounds" by Kenney
@@ -126,7 +126,7 @@ BaboCreve2.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: an explosion and metal impacts layered with synthesised sparks
 
-BaboCreve3.wav
+BaboCreve3.ogg
   "Sci-fi Sounds" by Kenney
   Source: https://kenney.nl/assets/sci-fi-sounds
   "Impact Sounds" by Kenney
@@ -136,128 +136,128 @@ BaboCreve3.wav
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: an explosion, metal impacts and a pot layered with synthesised sparks
 
-Explosion1.wav
+Explosion1.ogg
   "Rumble Explosion" by Michel Baradari (apollo-music.de), submitted by qubodup
   Source: https://opengameart.org/content/rumbleexplosion
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-ric1.wav
+ric1.ogg
   "pistol shot ricochet clean.wav" by cetsoundcrew
   Source: https://freesound.org/s/521370/
   Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-ric2.wav
+ric2.ogg
   "Bullet_Ricochet_02" by Artmasterrich
   Source: https://freesound.org/s/345412/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-ric3.wav
+ric3.ogg
   "Gun Shot.wav" by Bird_man
   Source: https://freesound.org/s/275151/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-ric4.wav
+ric4.ogg
   "pistol shot ricochet clean.wav" by cetsoundcrew
   Source: https://freesound.org/s/521370/
   Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
   Changes: temporary copy of ric1
 
-ric5.wav
+ric5.ogg
   "Gun Shot.wav" by Bird_man
   Source: https://freesound.org/s/275151/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: temporary copy of ric3
 
-douille1.wav
+douille1.ogg
   "Bullet case 7.62mm on concrete 1" by Joseph Sardin (BigSoundBank)
   Source: https://bigsoundbank.com/bullet-case-7-62mm-on-concrete-1-s1367.html
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-douille2.wav
+douille2.ogg
   "Bullet case 5.56mm on concrete 2" by Joseph Sardin (BigSoundBank)
   Source: https://bigsoundbank.com/bullet-case-5-56mm-on-concrete-2-s1362.html
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-douille3.wav
+douille3.ogg
   "Bullet case 5.56mm on concrete 5" by Joseph Sardin (BigSoundBank)
   Source: https://bigsoundbank.com/bullet-case-5-56mm-on-concrete-5-s1365.html
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-shotgunReload.wav
+shotgunReload.ogg
   "Toy Double Barrel Shotgun Reloading" by JumboSizedFish
   Source: https://freesound.org/s/693507/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: first pump only, 0.10 to 0.55 s
 
-PhotonStart.wav
+PhotonStart.ogg
   "synth_laser4" by The Berklee College of Music (Berklee44v13)
   Source: http://www.archive.org/details/Berklee44v13
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-LifePack.wav
+LifePack.ogg
   "Spell Sounds Starter Pack, spell.ogg" by p0ss
   Source: https://opengameart.org/content/spell-sounds-starter-pack
   Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 
-lavasteam.wav
+lavasteam.ogg
   "Lava Splash" by Michel Baradari (apollo-music.de)
   Source: https://opengameart.org/content/lava-splash
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-cocktailmolotov.wav
+cocktailmolotov.ogg
   "Short-Fireball-Woosh.flac" by wjl
   Source: https://freesound.org/s/267887/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-ftook.wav
+ftook.ogg
   "slap.wav" by VitaWrap
   Source: https://freesound.org/s/208432/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
   Changes: leading silence trimmed
 
-etook.wav
+etook.ogg
   "Alarm Siren.wav" by mirkosukovic
   Source: https://freesound.org/s/435666/
   Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-return.wav
+return.ogg
   "Typewriter Bell.wav" by ramsamba
   Source: https://freesound.org/s/318687/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
-cheerRedTeam.wav
+cheerRedTeam.ogg
   "Applause" by Blender Foundation (apricot.blender.org)
   Source: https://opengameart.org/content/applause
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
   Changes: twice the amplitude (+6 dB), peaks limited to -1 dBFS
 
-cheerBlueTeam.wav
+cheerBlueTeam.ogg
   "Applause" by Blender Foundation (apricot.blender.org)
   Source: https://opengameart.org/content/applause
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
   Changes: twice the amplitude (+6 dB), peaks limited to -1 dBFS
 
-lava.wav
+lava.ogg
   "Lava Loop" by Blender Foundation (apricot.blender.org), submitted by Lamoot
   Source: https://opengameart.org/content/lava-loop
   Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
 
-wind.wav
+wind.ogg
   "Spell Sounds Starter Pack, wind.ogg" by p0ss
   Source: https://opengameart.org/content/spell-sounds-starter-pack
   Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 
-rain2.wav
+rain2.ogg
   "Rain (long, thunder)" by WuxiaScrub
   Source: https://opengameart.org/content/rain-long-thunder
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-GrenadeRebond.wav
-overHeat.wav
-Button.wav
-ControlOver.wav
-Write.wav
-Chat.wav
-impact.wav
+GrenadeRebond.ogg
+overHeat.ogg
+Button.ogg
+ControlOver.ogg
+Write.ogg
+Chat.ogg
+impact.ogg
   0.05 s of silence by Piotr Pełzowski, until the real sound arrives
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
