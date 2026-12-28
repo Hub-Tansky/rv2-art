@@ -28,6 +28,7 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   (`fonts/body`, `fonts/body-strong`, OFL-1.1, `fonts/OFL-Barlow.txt`): the interface fonts (game ROBO-263).
 - `textures/ui/`: interface art from GUI round 7 (weapon and counter icons at 128, 32 px glyphs, inset tiles, menu
   background), exported with `src/ui/export_ui.py`, which also draws `textures/snowflake`.
+- `src/ui/glyphs/*.svg`: the 15 glyphs as vectors, for a larger export once the game draws them with mipmaps (game ROBO-442). Not in the pack yet.
 - `textures/ui/mouse-left`, `mouse-right`, `mouse-middle` (64 px, white on transparent, by the owner with Codex and Python): the mouse
   button pictograms the Welcome screen's key chips draw for Mouse1, Mouse2 and Mouse3 (game ROBO-314); review sheet `src/ui/mouse-glyphs-review.png`.
 - `fonts/RubikIso-Regular.ttf` (`fonts/spray`, OFL-1.1, `fonts/OFL-RubikIso.txt`) and `textures/effects/spray_paint`, `spray_wear`,
@@ -38,6 +39,8 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `textures/themes/<look>/floor_plate_*`, `floor_decals`, `wall_top_*`, `wall_side_*`, `wall_trim_*`, `wall_decals`: map pieces
   (round A, ROBO-291), new ids the game assembles by neighbours (ROBO-292, ROBO-293); `tex_*` stay. Sheets as generated,
   contact sheets and mock maps in `src/textures/map-a/`.
+- `src/textures/floor-grime/` (ROBO-444): the owner's masters for `floor_decals` cells 11 (grime along a wall) and 12 (grime in a corner);
+  `patch_decals.py` puts them into the atlases. Re-run it after any `export_map_a.py` re-export.
 - `textures/themes/<look>/wall_props` (RGBA 4x4) and `glow_sprites` (RGB 4x4, light on black, drawn additively), and
   `textures/effects/ember`, `smoke_soft`, `steam`, `dust` (128): map art round B (ROBO-294), used by map lighting
   (ROBO-295; glow sprites draw only where the pack has them) and wall-top props (ROBO-296). Picked sheets, contact
@@ -112,3 +115,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 24 | Pack 23 with gun and hit levels rebalanced (ROBO-412): `hit` and `hit1` louder, `hit2` starts at once (it had 0.24 s of silence), `SMG`, `Sniper`, `Shotgun` and `DualMachineGun` 5 to 8 dB quieter, `ChainGun` one shot instead of a whole burst per shot; same recordings |
 | 25 | Pack 24 with new sounds (ROBO-415): a heavier `ChainGun`, a deeper `SMG` with a longer tail, a `Sniper` with a returning echo, metallic `hit1` and `hit2`, and three different `BaboCreve` deaths, all layered from CC0 recordings |
 | 26 | Pack 25 with every sound as OGG instead of WAV (game ROBO-392, same recordings), without the unused `BombMark` texture (game ROBO-377) |
+| 27 | Pack 26 with new wall-base grime on the floor (ROBO-444): the old strips ended in hard vertical edges and, in three looks, stopped short of the wall, so single floor plates looked like dark tiles; the new ones fade out and touch the wall |
