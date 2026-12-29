@@ -152,21 +152,22 @@ ric2.ogg
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 
 ric3.ogg
-  "Gun Shot.wav" by Bird_man
-  Source: https://freesound.org/s/275151/
+  "Bullet_Ricochet_01" by Artmasterrich
+  Source: https://freesound.org/s/345413/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: rumble below 120 Hz cut, levelled, faded out, start trimmed by 0.04 s
 
 ric4.ogg
-  "pistol shot ricochet clean.wav" by cetsoundcrew
-  Source: https://freesound.org/s/521370/
-  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-  Changes: temporary copy of ric1
+  "fx_ricochet" by harrisonlace
+  Source: https://freesound.org/s/634884/
+  Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: rumble below 120 Hz cut, levelled, faded out
 
 ric5.ogg
-  "Gun Shot.wav" by Bird_man
-  Source: https://freesound.org/s/275151/
+  "Ricochet 2" by morganpurkis
+  Source: https://freesound.org/s/392975/
   Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
-  Changes: temporary copy of ric3
+  Changes: rumble below 120 Hz cut, levelled, faded out
 
 douille1.ogg
   "Bullet case 7.62mm on concrete 1" by Joseph Sardin (BigSoundBank)
