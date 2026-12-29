@@ -81,7 +81,7 @@ A new sound id the game doesn't load yet (`scrapdeck`, ROBO-277) also needs its 
 
 1. `tools/build-release.sh <n>` builds `rv2-art-<n>.tar.gz` (reproducible) and prints its SHA-256. Needs GNU tar, Python 3
    with numpy and Pillow (the wall_props join check).
-2. `gh release create rv2-art-<n> rv2-art-<n>.tar.gz --repo Hub-Tansky/rv2-art --title "Art pack <n>"`
+2. `tools/publish.sh rv2-art-<n>.tar.gz <sha256>` asks for the title (also used as the release notes) and to submit, then publishes.
 3. In the game repo, pin version, URL and SHA-256 in `game/src/ArtPack.cpp`.
 
 Never delete or replace a published release: installed games keep using its URL and hash.
