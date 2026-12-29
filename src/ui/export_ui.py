@@ -2,8 +2,9 @@
 """Art pack 15: the new interface (ROBO-262, ROBO-263, ROBO-305) from the approved GUI round 7, plus the snowflake.
 
 Usage: export_ui.py <round7 dir> <pack/main dir>   (Pillow)
-Copies the round 7 fonts, pads the 112 px weapon and counter renders to 128 px, copies the 32 px UI glyphs and the
-16 px inset tiles, fits the menu background to 2048x1024 and draws the snowflake.
+Copies the round 7 fonts, pads the 112 px weapon and counter renders to 128 px, copies the 16 px inset
+tiles, fits the menu background to 2048x1024 and draws the snowflake.
+The glyphs come from src/ui/glyphs since pack 30 (ROBO-442); the round 7 ones are left out.
 """
 import math
 import shutil
@@ -26,8 +27,6 @@ for p in sorted((r7 / "assets/icons").glob("*.png")):
         tile = Image.new("RGBA", (128, 128), (0, 0, 0, 0))
         tile.alpha_composite(im, (8, 8))
         tile.save(ui / p.name, optimize=True)
-    elif im.size == (32, 32):
-        im.save(ui / p.name, optimize=True)
 for p in sorted((r7 / "assets/textures").glob("*.png")):
     Image.open(p).convert("RGBA").save(ui / p.name, optimize=True)
 
