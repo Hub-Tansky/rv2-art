@@ -26,9 +26,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   Teko is under the SIL Open Font License 1.1 (`fonts/OFL.txt`), not the art licence.
 - `pack/main/fonts/` Teko SemiBold and Bold (`fonts/title`, `fonts/title-bold`) and Barlow Semi Condensed Medium and SemiBold
   (`fonts/body`, `fonts/body-strong`, OFL-1.1, `fonts/OFL-Barlow.txt`): the interface fonts (game ROBO-263).
-- `textures/ui/`: interface art from GUI round 7 (weapon and counter icons at 128, 32 px glyphs, inset tiles, menu
+- `textures/ui/`: interface art from GUI round 7 (weapon and counter icons at 128, inset tiles, menu
   background), exported with `src/ui/export_ui.py`, which also draws `textures/snowflake`.
-- `src/ui/glyphs/*.svg`: the 15 glyphs as vectors, for a larger export once the game draws them with mipmaps (game ROBO-442). Not in the pack yet.
+- `src/ui/glyphs/*.svg`: the 15 interface glyphs as vectors; the pack has them as 128 px PNGs (game ROBO-442). They need a game that draws them with mipmaps, so a client older than game PR #401 keeps an older pack.
 - `textures/ui/mouse-left`, `mouse-right`, `mouse-middle` (64 px, white on transparent, by the owner with Codex and Python): the mouse
   button pictograms the Welcome screen's key chips draw for Mouse1, Mouse2 and Mouse3 (game ROBO-314); review sheet `src/ui/mouse-glyphs-review.png`.
 - `fonts/RubikIso-Regular.ttf` (`fonts/spray`, OFL-1.1, `fonts/OFL-RubikIso.txt`) and `textures/effects/spray_paint`, `spray_wear`,
@@ -119,3 +119,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 27 | Pack 26 with new wall-base grime on the floor (ROBO-444): the old strips ended in hard vertical edges and, in three looks, stopped short of the wall, so single floor plates looked like dark tiles; the new ones fade out and touch the wall |
 | 28 | Pack 27 with the same new grime at the foot of the wall faces (ROBO-444): the old strips there also ended in hard vertical edges, so parts of a wall base looked like dark blocks |
 | 29 | Pack 28 with three new ricochets (ROBO-460): `ric3` and its copy `ric5` were a distorted gunshot, about 10 dB louder than `ric1`, and `ric4` was a copy of `ric1`; now all five files are different ricochets at a similar level |
+| 30 | Pack 29 with the 15 interface glyphs at 128 px instead of 32, same shapes (ROBO-442): sharp at 1440p and 4K |
