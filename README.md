@@ -62,7 +62,7 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   Creative Commons licence (CC0-1.0, CC-BY-3.0, CC-BY-4.0 or CC-BY-SA-3.0), named in its `pack.tsv` row with author and
   source, and credited in `sounds/CREDITS.txt` (`check-licence-rows.py` requires the entry). Masters and the licence list
   stay on the owner's Mac (`Assets/sounds/new_sound_handpicked_try2/`, rv2-docs `20-product/game assets/New-sounds/sounds-licensing-try2.md`).
-  `BaboCreve3`, `ric4` and `ric5` are temporary copies of `BaboCreve2`, `ric1` and `ric3`. `GrenadeRebond`, `overHeat`,
+  `GrenadeRebond`, `overHeat`,
   `Button`, `ControlOver`, `Write`, `Chat` and `impact` are 0.05 s of silence (`sounds/<name>.ogg`) until their
   sounds arrive, so the base pack's placeholders don't play.
 
@@ -118,3 +118,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 26 | Pack 25 with every sound as OGG instead of WAV (game ROBO-392, same recordings), without the unused `BombMark` texture (game ROBO-377) |
 | 27 | Pack 26 with new wall-base grime on the floor (ROBO-444): the old strips ended in hard vertical edges and, in three looks, stopped short of the wall, so single floor plates looked like dark tiles; the new ones fade out and touch the wall |
 | 28 | Pack 27 with the same new grime at the foot of the wall faces (ROBO-444): the old strips there also ended in hard vertical edges, so parts of a wall base looked like dark blocks |
+| 29 | Pack 28 with three new ricochets (ROBO-460): `ric3` and its copy `ric5` were a distorted gunshot, about 10 dB louder than `ric1`, and `ric4` was a copy of `ric1`; now all five files are different ricochets at a similar level |
