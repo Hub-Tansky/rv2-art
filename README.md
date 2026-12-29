@@ -22,6 +22,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   converted with the game repo's `tools/gltf-to-dko.py` (ADR ROBO-247). Batch 2 adds the 14 weapon models plus
   Hand, Rocket, Douille, Gib, LifePack and Antena, exported straight from Blender. The DKO loads its texture by file
   name from its own folder, so the batch 2 texture rows use `<name>-texture` ids that override nothing.
+- `pack/main/models/shells/<name>-free`, `-blue`, `-red` and `pack/main/models/mounts/<gun>` (game ROBO-465): the 29 ball bodies v2 and
+  the eight guns with their shoe and grip, additive ids. Copied from the owner's handoff `Assets/20261230-ball-bodies-v2` (sources, catalog
+  and `tools/build.py` are there); its picker icons are left out, because the game draws the cards in 3D.
 - `pack/main/fonts/Teko-Medium.ttf` at id `fonts/babo`: the game font, baked at load (game ADR 0067, ROBO-265).
   Teko is under the SIL Open Font License 1.1 (`fonts/OFL.txt`), not the art licence.
 - `pack/main/fonts/` Teko SemiBold and Bold (`fonts/title`, `fonts/title-bold`) and Barlow Semi Condensed Medium and SemiBold
