@@ -12,12 +12,6 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `pack/main/pack.tsv`: one row per file (id, file, type, format, author, tool, licence, source), checked by the
   game repo's `tools/check-pack.py --base content/base-pack.tsv`.
 - `pack/main/textures/...`: files at the same ids as the base pack.
-- `pack/main/skins/<name>.png` (512x256 RGB, equirectangular) and `<name>_mask.png` (white where team colour goes):
-  full-colour ball skins, new ids `skins/<name>` and `skins/<name>_mask` (game ADR ROBO-258). `skin10` is face 08,
-  the default skin. Since pack 16 (ROBO-309) each face fills a hemisphere, centred on the equator at u = 0.5, the same
-  face sits on the back (centre u = 0), and the mask is a team belt on the great circle between them, so a rolling
-  ball always shows a face and its team. Made by `tools/skin-faces.py` from the export sources (owner Mac
-  `Assets/new_assets/design/export/src/K*.png`); review sheet `src/skins/review-old-vs-new.jpg`.
 - `pack/main/models/<name>.DKO` with their PNG textures beside them: CTF flags (10 frames, a 1 s loop) and flag pods,
   converted with the game repo's `tools/gltf-to-dko.py` (ADR ROBO-247). Batch 2 adds the 14 weapon models plus
   Hand, Rocket, Douille, Gib, LifePack and Antena, exported straight from Blender. The DKO loads its texture by file
@@ -123,3 +117,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 28 | Pack 27 with the same new grime at the foot of the wall faces (ROBO-444): the old strips there also ended in hard vertical edges, so parts of a wall base looked like dark blocks |
 | 29 | Pack 28 with three new ricochets (ROBO-460): `ric3` and its copy `ric5` were a distorted gunshot, about 10 dB louder than `ric1`, and `ric4` was a copy of `ric1`; now all five files are different ricochets at a similar level |
 | 30 | Pack 29 with the 15 interface glyphs at 128 px instead of 32, same shapes (ROBO-442): sharp at 1440p and 4K |
+| 31 | Pack 30 with 29 modelled ball bodies (free, blue and red) and eight guns with their mount (game ROBO-465), without the 17 painted faces they replace |
