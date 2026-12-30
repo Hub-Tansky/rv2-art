@@ -16,7 +16,7 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
   converted with the game repo's `tools/gltf-to-dko.py` (ADR ROBO-247). Batch 2 adds the 14 weapon models plus
   Hand, Rocket, Douille, Gib, LifePack and Antena, exported straight from Blender. The DKO loads its texture by file
   name from its own folder, so the batch 2 texture rows use `<name>-texture` ids that override nothing.
-- `pack/main/models/shells/<name>-free`, `-blue`, `-red` and `pack/main/models/mounts/<gun>` (game ROBO-465): the 29 ball bodies v2 and
+- `pack/main/models/shells/<name>-free`, `-blue`, `-red` and `pack/main/models/mounts/<gun>` (game ROBO-465): 28 of the 29 ball bodies v2 (without Vortex) and
   the eight guns with their shoe and grip, additive ids. Copied from the owner's handoff `Assets/20261230-ball-bodies-v2` (sources, catalog
   and `tools/build.py` are there); its picker icons are left out, because the game draws the cards in 3D.
 - `pack/main/fonts/Teko-Medium.ttf` at id `fonts/babo`: the game font, baked at load (game ADR 0067, ROBO-265).
@@ -117,4 +117,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 28 | Pack 27 with the same new grime at the foot of the wall faces (ROBO-444): the old strips there also ended in hard vertical edges, so parts of a wall base looked like dark blocks |
 | 29 | Pack 28 with three new ricochets (ROBO-460): `ric3` and its copy `ric5` were a distorted gunshot, about 10 dB louder than `ric1`, and `ric4` was a copy of `ric1`; now all five files are different ricochets at a similar level |
 | 30 | Pack 29 with the 15 interface glyphs at 128 px instead of 32, same shapes (ROBO-442): sharp at 1440p and 4K |
-| 31 | Pack 30 with 29 modelled ball bodies (free, blue and red) and eight guns with their mount (game ROBO-465), without the 17 painted faces they replace |
+| 31 | Pack 30 with 28 modelled ball bodies (free, blue and red) and eight guns with their mount (game ROBO-465), without the 17 painted faces they replace |

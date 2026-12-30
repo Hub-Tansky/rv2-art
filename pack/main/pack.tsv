@@ -435,7 +435,3 @@ models/shells/turbine-blue	models/shells/turbine-blue.DKO	model	DKO v2, 8720 tri
 models/shells/turbine-free	models/shells/turbine-free.DKO	model	DKO v2, 8720 triangles, 1 frame	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / turbine-free
 models/shells/turbine-free-finish	models/shells/turbine-free-finish.png	texture	PNG 256×8×24	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / turbine-free-finish
 models/shells/turbine-red	models/shells/turbine-red.DKO	model	DKO v2, 8720 triangles, 1 frame	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / turbine-red
-models/shells/vortex-blue	models/shells/vortex-blue.DKO	model	DKO v2, 6720 triangles, 1 frame	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / vortex-blue
-models/shells/vortex-free	models/shells/vortex-free.DKO	model	DKO v2, 6720 triangles, 1 frame	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / vortex-free
-models/shells/vortex-free-finish	models/shells/vortex-free-finish.png	texture	PNG 256×8×24	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / vortex-free-finish
-models/shells/vortex-red	models/shells/vortex-red.DKO	model	DKO v2, 6720 triangles, 1 frame	Piotr Pełzowski	Codex, Python, gltf-to-dko.py	LicenseRef-RV2-Art	RV2 shell collection v5 / vortex-red
