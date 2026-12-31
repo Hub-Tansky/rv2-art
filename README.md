@@ -28,6 +28,9 @@ the game downloads on first run and stacks over its free placeholder pack (ADR 0
 - `src/ui/glyphs/*.svg`: the 15 interface glyphs as vectors; the pack has them as 128 px PNGs (game ROBO-442). They need a game that draws them with mipmaps, so a client older than game PR #401 keeps an older pack.
 - `textures/ui/mouse-left`, `mouse-right`, `mouse-middle` (64 px, white on transparent, by the owner with Codex and Python): the mouse
   button pictograms the Welcome screen's key chips draw for Mouse1, Mouse2 and Mouse3 (game ROBO-314); review sheet `src/ui/mouse-glyphs-review.png`.
+- `textures/ui/report-player`, `player-rules`, `report-copy`, `report-email` (64 px, white, tinted by the game) and the match menu's Team icons
+  `team-auto-assign`, `team-spectate` (64 px, white) and `team-join-blue`, `team-join-red` (128 px, full colour, drawn untinted; the Carbide shell):
+  game ROBO-150. SVG sources and the ball renderer (it reads the owner's private Carbide GLBs) in `src/ui/reporting/`.
 - `fonts/RubikIso-Regular.ttf` (`fonts/spray`, OFL-1.1, `fonts/OFL-RubikIso.txt`) and `textures/effects/spray_paint`, `spray_wear`,
   `spray_marks`: wall sprays (game ROBO-297). Masters in `src/textures/map-c/`: C01 paint sheet v1, the owner's v2 handoff
   (sentences, marks atlas, manifest, preview), export contact sheet and report; cut by rv2-docs `map-art-round-c/tools/export_map_c.py`.
@@ -118,3 +121,4 @@ Never delete or replace a published release: installed games keep using its URL 
 | 29 | Pack 28 with three new ricochets (ROBO-460): `ric3` and its copy `ric5` were a distorted gunshot, about 10 dB louder than `ric1`, and `ric4` was a copy of `ric1`; now all five files are different ricochets at a similar level |
 | 30 | Pack 29 with the 15 interface glyphs at 128 px instead of 32, same shapes (ROBO-442): sharp at 1440p and 4K |
 | 31 | Pack 30 with 28 modelled ball bodies (free, blue and red) and eight guns with their mount (game ROBO-465), without the 17 painted faces they replace |
+| 32 | Pack 31 plus eight interface icons (game ROBO-150): reporting a player by email, the player rules, and new Team icons in the match menu |

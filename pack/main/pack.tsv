@@ -247,6 +247,14 @@ textures/ui/weapon-sniper	textures/ui/weapon-sniper.png	texture	PNG 128×128×32
 textures/ui/mouse-left	textures/ui/mouse-left.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
 textures/ui/mouse-middle	textures/ui/mouse-middle.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
 textures/ui/mouse-right	textures/ui/mouse-right.png	texture	PNG 64×64×32	Piotr Pełzowski	Codex and Python	LicenseRef-RV2-Art	ROBO-314 / mouse pictograms
+textures/ui/player-rules	textures/ui/player-rules.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/report-copy	textures/ui/report-copy.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/report-email	textures/ui/report-email.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/report-player	textures/ui/report-player.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/team-auto-assign	textures/ui/team-auto-assign.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/team-join-blue	textures/ui/team-join-blue.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender render of the shipped Carbide shell (src/ui/reporting/render-teams.py)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/team-join-red	textures/ui/team-join-red.png	texture	PNG 128×128×32	Piotr Pełzowski	Blender render of the shipped Carbide shell (src/ui/reporting/render-teams.py)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
+textures/ui/team-spectate	textures/ui/team-spectate.png	texture	PNG 64×64×32	Piotr Pełzowski	SVG from an AI coding model, exported as PNG (src/ui/reporting)	LicenseRef-RV2-Art	ROBO-150 / reporting by email and Team icons
 textures/snowflake	textures/snowflake.png	texture	PNG 32×32×32	Piotr Pełzowski	Pillow (src/ui/export_ui.py)	LicenseRef-RV2-Art	Art pack 15 / drawn six-armed flake
 sounds/SMG	sounds/SMG.ogg	sound	OGG 1ch 44100 Hz 0.55 s	Ben Jaszczak et al.	layered from the sources in sounds/CREDITS.txt with numpy and scipy	CC0-1.0	https://opengameart.org/content/the-free-firearm-sound-library
 sounds/ChainGun	sounds/ChainGun.ogg	sound	OGG 1ch 44100 Hz 0.42 s	ajhartman42295, SamsterBirdies, Ben Jaszczak et al., Kenney	layered from the sources in sounds/CREDITS.txt with numpy and scipy	CC0-1.0	https://freesound.org/s/668071/
